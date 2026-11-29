@@ -1,8 +1,29 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-11-28T21:24:15+00:00",
+    "updatedAt": "2026-11-29T02:27:41+00:00",
     "headlines": [
+      {
+        "title": "Kinderen omgekomen bij Myanmarese luchtaanvallen op school en bruiloft",
+        "url": "https://www.nu.nl/buitenland/6418141/kinderen-omgekomen-bij-myanmarese-luchtaanvallen-op-school-en-bruiloft.html",
+        "date": "Sat, 28 Nov 2026 22:53:40 +0100",
+        "summary": "Luchtaanvallen door het Myanmarese leger hebben zeker dertig mensen het leven gekost. Onder hen zijn ook kinderen. De aanvallen volgen kort nadat het Internationaal Gerechtshof Myanmar in een historische veroordeling schuldig bevond aan genocide.",
+        "imageUrl": "https://images.nu.nl/m/zb9xr9aatafw_sqr256/1802/0/3603/3603/kinderen-omgekomen-bij-myanmarese-luchtaanvallen-op-school-en-bruiloft.jpg"
+      },
+      {
+        "title": "Video | Bokser Kraus slaat tegenstander knock-out met snoeiharde leverstoot",
+        "url": "https://www.nu.nl/332734/video/bokser-gradus-kraus-slaat-tegenstander-knock-out-met-snoeiharde-leverstoot.html",
+        "date": "Sat, 28 Nov 2026 22:39:05 +0100",
+        "summary": "",
+        "imageUrl": "https://images.nu.nl/m/ojkxes7ap83x_sqr256/225/0/1080/1080/bokser-gradus-kraus-slaat-tegenstander-knock-out-met-snoeiharde-leverstoot.jpg"
+      },
+      {
+        "title": "Kelly Osbourne over reacties op gewichtsverlies: 'Nog nooit zo wreed behandeld'",
+        "url": "https://www.nu.nl/achterklap/6418149/kelly-osbourne-over-reacties-op-gewichtsverlies-nog-nooit-zo-wreed-behandeld.html",
+        "date": "Sat, 28 Nov 2026 22:32:39 +0100",
+        "summary": "Kelly Osbourne is niet te spreken over reacties op haar lichaam die ze kreeg na de dood van haar vader Ozzy Osbourne. In een interview met The Telegraph uit ze haar verbazing over hoe \"wreed\" mensen waren, omdat ze flink was afgevallen.",
+        "imageUrl": "https://images.nu.nl/m/k5sxh7fancmp_sqr256/264/0/1944/1944/kelly-osbourne-over-reacties-op-gewichtsverlies-nog-nooit-zo-wreed-behandeld.jpg"
+      },
       {
         "title": "Gradus Kraus imponeert opnieuw met knock-out in bokspartij om Europese titels",
         "url": "https://www.nu.nl/sport-overig/6418056/gradus-kraus-imponeert-opnieuw-met-knock-out-in-bokspartij-om-europese-titels.html",
@@ -30,27 +51,6 @@
         "date": "Sat, 28 Nov 2026 21:05:33 +0100",
         "summary": "De gemeente Utrecht betaalt mee aan de uitvaart van de negentienjarige Mohammed, bevestigt een woordvoerder aan persbureau ANP na berichtgeving van RTL Nieuws . Het lichaam van de man werd deze week gevonden in een vrieskist op straat.",
         "imageUrl": "https://images.nu.nl/m/887xopxadmc7_sqr256/0/0/4092/4092/gemeente-utrecht-betaalt-mee-aan-uitvaart-van-in-vrieskist-gevonden-man.jpg"
-      },
-      {
-        "title": "Video | Márquez springt net op tijd van brandende motor vlak voor sprintrace",
-        "url": "https://www.nu.nl/332730/video/marquez-springt-net-op-tijd-van-brandende-motor-vlak-voor-start-sprintrace.html",
-        "date": "Sat, 28 Nov 2026 20:37:02 +0100",
-        "summary": "",
-        "imageUrl": "https://images.nu.nl/m/nfpxrrha24i9_sqr256/124/1/867/867/marquez-springt-net-op-tijd-van-brandende-motor-vlak-voor-start-sprintrace.jpg"
-      },
-      {
-        "title": "PSV wint ruim van Go Ahead dankzij goals Van Bommel en reddingen Kovár",
-        "url": "https://www.nu.nl/voetbal/6418129/psv-wint-ruim-van-go-ahead-dankzij-goals-van-bommel-en-reddingen-kovar.html",
-        "date": "Sat, 28 Nov 2026 20:34:58 +0100",
-        "summary": "Koploper PSV heeft zaterdag een ruime 4-0-zege op Go Ahead Eagles in de Eredivisie geboekt. De ploeg van coach Peter Bosz werd geholpen door doelman Matej Kovár, die in het Philips Stadion uitblonk met meerdere reddingen. Ruben van Bommel tekende voor twee goals.",
-        "imageUrl": "https://images.nu.nl/m/w6exzbtae3ad_sqr256/1207/76/3277/3277/psv-wint-ruim-van-go-ahead-dankzij-goals-van-bommel-en-reddingen-kovar.jpg"
-      },
-      {
-        "title": "'Vechter' Yesilgöz staat nog, maar volgend risico was al aanwezig op VVD-congres",
-        "url": "https://www.nu.nl/politiek/6418123/vechter-yesilgoz-staat-nog-maar-volgend-risico-was-al-aanwezig-op-vvd-congres.html",
-        "date": "Sat, 28 Nov 2026 20:20:40 +0100",
-        "summary": "Dilan Yesilgöz overleeft weer een crisis. Haar positie als VVD-leider is daarmee veiliggesteld. Het zal haar imago als politieke straatvechter verder versterken, al toonde ze zich ook schuldbewuster dan ooit en zat er zelfs een aardig woordje voor PRO in.",
-        "imageUrl": "https://images.nu.nl/m/dvux7nma0y1c_sqr256/1499/5/4501/4501/vechter-yesilgoz-staat-nog-maar-volgend-risico-was-al-aanwezig-op-vvd-congres.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "22:20",
+        "time": "03:30",
         "mmHour": 0.0
       },
       {
-        "time": "22:25",
+        "time": "03:35",
         "mmHour": 0.0
       },
       {
-        "time": "22:30",
+        "time": "03:40",
         "mmHour": 0.0
       },
       {
-        "time": "22:35",
+        "time": "03:45",
         "mmHour": 0.0
       },
       {
-        "time": "22:40",
+        "time": "03:50",
         "mmHour": 0.0
       },
       {
-        "time": "22:45",
+        "time": "03:55",
         "mmHour": 0.0
       },
       {
-        "time": "22:50",
+        "time": "04:00",
         "mmHour": 0.0
       },
       {
-        "time": "22:55",
+        "time": "04:05",
         "mmHour": 0.0
       },
       {
-        "time": "23:00",
+        "time": "04:10",
         "mmHour": 0.0
       },
       {
-        "time": "23:05",
+        "time": "04:15",
         "mmHour": 0.0
       },
       {
-        "time": "23:10",
+        "time": "04:20",
         "mmHour": 0.0
       },
       {
-        "time": "23:15",
-        "mmHour": 0.0
+        "time": "04:25",
+        "mmHour": 0.1
       },
       {
-        "time": "23:20",
-        "mmHour": 0.0
+        "time": "04:30",
+        "mmHour": 0.1
       },
       {
-        "time": "23:25",
-        "mmHour": 0.0
+        "time": "04:35",
+        "mmHour": 0.1
       },
       {
-        "time": "23:30",
-        "mmHour": 0.0
+        "time": "04:40",
+        "mmHour": 0.1
       },
       {
-        "time": "23:35",
-        "mmHour": 0.0
-      },
-      {
-        "time": "23:40",
-        "mmHour": 0.0
-      },
-      {
-        "time": "23:45",
-        "mmHour": 0.0
-      },
-      {
-        "time": "23:50",
-        "mmHour": 0.0
-      },
-      {
-        "time": "23:55",
-        "mmHour": 0.0
-      },
-      {
-        "time": "00:00",
-        "mmHour": 0.0
-      },
-      {
-        "time": "00:05",
-        "mmHour": 0.0
-      },
-      {
-        "time": "00:10",
+        "time": "04:45",
         "mmHour": 0.21
       },
       {
-        "time": "00:15",
+        "time": "04:50",
+        "mmHour": 0.21
+      },
+      {
+        "time": "04:55",
+        "mmHour": 0.21
+      },
+      {
+        "time": "05:00",
+        "mmHour": 0.21
+      },
+      {
+        "time": "05:05",
+        "mmHour": 0.21
+      },
+      {
+        "time": "05:10",
+        "mmHour": 0.21
+      },
+      {
+        "time": "05:15",
         "mmHour": 0.1
+      },
+      {
+        "time": "05:20",
+        "mmHour": 0.0
+      },
+      {
+        "time": "05:25",
+        "mmHour": 0.0
       }
     ],
-    "temperature": 1.9,
+    "temperature": 3.0,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-11-28T21:24:16+00:00",
-    "rainUpdatedAt": "2026-11-28T21:24:16+00:00"
+    "weatherUpdatedAt": "2026-11-29T02:27:42+00:00",
+    "rainUpdatedAt": "2026-11-29T02:27:43+00:00"
   }
 }
