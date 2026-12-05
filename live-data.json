@@ -1,8 +1,15 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-04T23:51:10+00:00",
+    "updatedAt": "2026-12-05T05:12:11+00:00",
     "headlines": [
+      {
+        "title": "Stroomprijs sinds april verdrievoudigd door hoge gasprijs en sluiting centrales",
+        "url": "https://www.nu.nl/economie/6418522/stroomprijs-sinds-april-verdrievoudigd-door-hoge-gasprijs-en-sluiting-centrales.html",
+        "date": "Sat, 05 Dec 2026 05:14:35 +0100",
+        "summary": "De gemiddelde dynamische elektriciteitsprijs was in november bijna drie keer zo hoog als in april. Dat komt door het koude weer, de hoge gasprijs en het verdwijnen van kern- en kolencentrales in Noordwest-Europa die juist in de winter nodig zijn.",
+        "imageUrl": "https://images.nu.nl/m/zg8xniza66wa_sqr256/598/0/1078/1078/stroomprijs-sinds-april-verdrievoudigd-door-hoge-gasprijs-en-sluiting-centrales.jpg"
+      },
       {
         "title": "Ein bisschen Frieden-componist Ralph Siegel (81) overleden",
         "url": "https://www.nu.nl/muziek/6418852/ein-bisschen-frieden-componist-ralph-siegel-81-overleden.html",
@@ -14,7 +21,7 @@
         "title": "Duitsland geeft geroofde prehistorische voorwerpen terug aan Griekenland",
         "url": "https://www.nu.nl/wetenschap/6418849/duitsland-geeft-geroofde-prehistorische-voorwerpen-terug-aan-griekenland.html",
         "date": "Fri, 04 Dec 2026 23:25:14 +0100",
-        "summary": "Duitsland heeft vrijdag meer dan 8.000 prehistorische voorwerpen teruggegeven aan Griekenland. De potscherven, botten en stenen objecten werden tijdens de Tweede Wereldoorlog door de nazi's meegenomen.",
+        "summary": "Duitsland heeft vrijdag meer dan 8.000 prehistorische voorwerpen teruggegeven aan Griekenland. De potscherven, botten en stenen objecten werden tijdens de Tweede Wereldoorlog door de nazi's gestolen.",
         "imageUrl": "https://images.nu.nl/m/n33xe4pa4nmd_sqr256/225/221/434/434/duitsland-geeft-geroofde-prehistorische-voorwerpen-terug-aan-griekenland.jpg"
       },
       {
@@ -44,13 +51,6 @@
         "date": "Fri, 04 Dec 2026 20:58:42 +0100",
         "summary": "De familie van Jan G. uit Overasselt stapt naar de bestuursrechter om terug te kunnen keren naar huis, bevestigt de rechtbank Arnhem tegenover persbureau ANP na berichtgeving van de Gelderlander . De woning werd begin september voor een jaar gesloten na een schietpartij.",
         "imageUrl": "https://images.nu.nl/m/vtvxe17a8zkj_sqr256/1184/0/5681/5681/familie-jan-g-wil-terug-naar-huis-waar-schietpartij-plaatsvond-en-spant-zaak-aan.jpg"
-      },
-      {
-        "title": "Gigantische ruwe diamant uit Botswana gaat voor veiling op wereldtournee",
-        "url": "https://www.nu.nl/buitenland/6418835/gigantische-ruwe-diamant-uit-botswana-gaat-voor-veiling-op-wereldtournee.html",
-        "date": "Fri, 04 Dec 2026 20:23:39 +0100",
-        "summary": "De Botswana Star, een van de grootste ruwe diamanten ter wereld, gaat op wereldtournee. De steen wordt komende zomer in stukken verdeeld, die vervolgens worden geslepen en gepolijst. Tot die tijd is de diamant in verschillende landen te zien.",
-        "imageUrl": "https://images.nu.nl/m/ehpxzf3a6xpv_sqr256/870/0/4138/4138/gigantische-ruwe-diamant-uit-botswana-gaat-voor-veiling-op-wereldtournee.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "00:55",
+        "time": "06:15",
         "mmHour": 0.0
       },
       {
-        "time": "01:00",
+        "time": "06:20",
         "mmHour": 0.0
       },
       {
-        "time": "01:05",
+        "time": "06:25",
         "mmHour": 0.0
       },
       {
-        "time": "01:10",
+        "time": "06:30",
         "mmHour": 0.0
       },
       {
-        "time": "01:15",
+        "time": "06:35",
         "mmHour": 0.0
       },
       {
-        "time": "01:20",
+        "time": "06:40",
         "mmHour": 0.0
       },
       {
-        "time": "01:25",
+        "time": "06:45",
         "mmHour": 0.0
       },
       {
-        "time": "01:30",
+        "time": "06:50",
         "mmHour": 0.0
       },
       {
-        "time": "01:35",
+        "time": "06:55",
         "mmHour": 0.0
       },
       {
-        "time": "01:40",
+        "time": "07:00",
         "mmHour": 0.0
       },
       {
-        "time": "01:45",
+        "time": "07:05",
         "mmHour": 0.0
       },
       {
-        "time": "01:50",
+        "time": "07:10",
         "mmHour": 0.0
       },
       {
-        "time": "01:55",
+        "time": "07:15",
         "mmHour": 0.0
       },
       {
-        "time": "02:00",
+        "time": "07:20",
         "mmHour": 0.0
       },
       {
-        "time": "02:05",
+        "time": "07:25",
         "mmHour": 0.0
       },
       {
-        "time": "02:10",
+        "time": "07:30",
         "mmHour": 0.0
       },
       {
-        "time": "02:15",
+        "time": "07:35",
         "mmHour": 0.0
       },
       {
-        "time": "02:20",
+        "time": "07:40",
         "mmHour": 0.0
       },
       {
-        "time": "02:25",
+        "time": "07:45",
         "mmHour": 0.0
       },
       {
-        "time": "02:30",
+        "time": "07:50",
         "mmHour": 0.0
       },
       {
-        "time": "02:35",
+        "time": "07:55",
         "mmHour": 0.0
       },
       {
-        "time": "02:40",
+        "time": "08:00",
         "mmHour": 0.0
       },
       {
-        "time": "02:45",
+        "time": "08:05",
         "mmHour": 0.0
       },
       {
-        "time": "02:50",
+        "time": "08:10",
         "mmHour": 0.0
       }
     ],
-    "temperature": 6.8,
+    "temperature": 6.4,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-04T23:51:11+00:00",
-    "rainUpdatedAt": "2026-12-04T23:51:11+00:00"
+    "weatherUpdatedAt": "2026-12-05T05:12:11+00:00",
+    "rainUpdatedAt": "2026-12-05T05:12:12+00:00"
   }
 }
