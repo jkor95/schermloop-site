@@ -1,14 +1,21 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-05T21:58:31+00:00",
+    "updatedAt": "2026-12-06T03:08:17+00:00",
     "headlines": [
       {
-        "title": "WK-ticket voelt als 'opluchting' na roerige week Oranjevrouwen: 'Het deed pijn'",
-        "url": "https://www.nu.nl/voetbal/6418923/wk-ticket-voelt-als-opluchting-na-roerige-week-oranjevrouwen-het-deed-pijn.html",
+        "title": "Pakistan beëindigt gijzeling in kopermijn, alle militanten doodgeschoten",
+        "url": "https://www.nu.nl/buitenland/6418926/pakistan-beeindigt-gijzeling-in-kopermijn-alle-militanten-doodgeschoten.html",
+        "date": "Sat, 05 Dec 2026 23:54:52 +0100",
+        "summary": "Het Pakistaanse leger heeft de gijzeling in de kopermijn in de provincie Beloetsjistan zaterdag beëindigd. Alle zeven gijzelnemers zijn daarbij gedood. De gijzelnemers vermoorden acht medewerkers.",
+        "imageUrl": "https://images.nu.nl/m/c8jxusha7x95_sqr256/691/136/2445/2445/pakistan-beeindigt-gijzeling-in-kopermijn-alle-militanten-doodgeschoten.jpg"
+      },
+      {
+        "title": "Vreugde en pijn bij Oranjevrouwen na WK-ticket: 'Wij zijn heel erg fout geweest'",
+        "url": "https://www.nu.nl/voetbal/6418923/vreugde-en-pijn-bij-oranjevrouwen-na-wk-ticket-wij-zijn-heel-erg-fout-geweest.html",
         "date": "Sat, 05 Dec 2026 22:36:09 +0100",
         "summary": "Na roerige dagen zijn de Oranjevrouwen vooral opgelucht dat ze zich geplaatst hebben voor het WK van 2027 in Brazilië. In Stadion Galgenwaard lagen vreugde en pijn dicht bij elkaar, vanwege het racisme-incident uit 2017. \"Ik was bang, maar ook heel blij dat ik mocht spelen.\"",
-        "imageUrl": "https://images.nu.nl/m/6spxp7tapjni_sqr256/957/6/3572/3572/wk-ticket-voelt-als-opluchting-na-roerige-week-oranjevrouwen-het-deed-pijn.jpg"
+        "imageUrl": "https://images.nu.nl/m/og3xgddakd8j_sqr256/1183/105/2630/2630/vreugde-en-pijn-bij-oranjevrouwen-na-wk-ticket-wij-zijn-heel-erg-fout-geweest.jpg"
       },
       {
         "title": "PSV wint kraker tegen AZ door eigen goal Stengs in tumultueuze slotfase",
@@ -44,13 +51,6 @@
         "date": "Sat, 05 Dec 2026 20:40:41 +0100",
         "summary": "De Amerikaanse president Donald Trump heeft jazzzangeres Billie Holiday postuum gratie verleend, bijna zeventig jaar na haar dood. Ze werd in 1947 veroordeeld voor drugsbezit. Trump heeft deze week ruim zestig graties verleend, onder wie een aantal bekende Amerikanen.",
         "imageUrl": "https://images.nu.nl/m/fo9xfl9a89jl_sqr256/740/2/2032/2032/trump-verleent-postuum-gratie-aan-jazzlegende-billie-holiday.jpg"
-      },
-      {
-        "title": "Thialf maakt buiging voor Jílek: 'Zijn recordrace deed me denken aan Kramer'",
-        "url": "https://www.nu.nl/schaatsen/6418910/thialf-maakt-buiging-voor-jilek-zijn-recordrace-deed-me-denken-aan-kramer.html",
-        "date": "Sat, 05 Dec 2026 20:24:31 +0100",
-        "summary": "Een twintigjarige Tsjech gaf zaterdag een fraai sinterklaascadeau aan Thialf. Metodej Jílek schaatste op indrukwekkende wijze naar een wereldrecord op de 10 kilometer. \"Zijn wil om te winnen doet me denken aan Sven Kramer.\"",
-        "imageUrl": "https://images.nu.nl/m/rn7xsi0am8ap_sqr256/731/2/2360/2360/thialf-maakt-buiging-voor-jilek-zijn-recordrace-deed-me-denken-aan-kramer.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "23:00",
+        "time": "04:05",
         "mmHour": 0.0
       },
       {
-        "time": "23:05",
+        "time": "04:10",
         "mmHour": 0.0
       },
       {
-        "time": "23:10",
+        "time": "04:15",
         "mmHour": 0.0
       },
       {
-        "time": "23:15",
+        "time": "04:20",
         "mmHour": 0.0
       },
       {
-        "time": "23:20",
+        "time": "04:25",
         "mmHour": 0.0
       },
       {
-        "time": "23:25",
+        "time": "04:30",
         "mmHour": 0.0
       },
       {
-        "time": "23:30",
+        "time": "04:35",
         "mmHour": 0.0
       },
       {
-        "time": "23:35",
+        "time": "04:40",
         "mmHour": 0.0
       },
       {
-        "time": "23:40",
+        "time": "04:45",
         "mmHour": 0.0
       },
       {
-        "time": "23:45",
+        "time": "04:50",
         "mmHour": 0.0
       },
       {
-        "time": "23:50",
+        "time": "04:55",
         "mmHour": 0.0
       },
       {
-        "time": "23:55",
+        "time": "05:00",
         "mmHour": 0.0
       },
       {
-        "time": "00:00",
+        "time": "05:05",
         "mmHour": 0.0
       },
       {
-        "time": "00:05",
+        "time": "05:10",
         "mmHour": 0.0
       },
       {
-        "time": "00:10",
+        "time": "05:15",
         "mmHour": 0.0
       },
       {
-        "time": "00:15",
+        "time": "05:20",
         "mmHour": 0.0
       },
       {
-        "time": "00:20",
+        "time": "05:25",
         "mmHour": 0.0
       },
       {
-        "time": "00:25",
+        "time": "05:30",
         "mmHour": 0.0
       },
       {
-        "time": "00:30",
+        "time": "05:35",
         "mmHour": 0.0
       },
       {
-        "time": "00:35",
+        "time": "05:40",
         "mmHour": 0.0
       },
       {
-        "time": "00:40",
+        "time": "05:45",
         "mmHour": 0.0
       },
       {
-        "time": "00:45",
+        "time": "05:50",
         "mmHour": 0.0
       },
       {
-        "time": "00:50",
+        "time": "05:55",
         "mmHour": 0.0
       },
       {
-        "time": "00:55",
+        "time": "06:00",
         "mmHour": 0.0
       }
     ],
     "temperature": 5.9,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-05T21:58:32+00:00",
-    "rainUpdatedAt": "2026-12-05T21:58:33+00:00"
+    "weatherUpdatedAt": "2026-12-06T03:08:17+00:00",
+    "rainUpdatedAt": "2026-12-06T03:08:18+00:00"
   }
 }
