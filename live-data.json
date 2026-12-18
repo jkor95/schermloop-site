@@ -1,13 +1,13 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-17T22:50:44+00:00",
+    "updatedAt": "2026-12-18T01:50:59+00:00",
     "headlines": [
       {
         "title": "Oud-kampioen Price blameert zich tegen nummer 158 van de wereld op WK darts",
         "url": "https://www.nu.nl/darts/6420283/oud-kampioen-price-blameert-zich-tegen-nummer-158-van-de-wereld-op-wk-darts.html",
         "date": "Thu, 17 Dec 2026 23:11:53 +0100",
-        "summary": "Gerwyn Price heeft zich donderdag geblameerd op het WK darts in Londen. De enkelvoudig wereldkampioen verloor van de Australiër Raymond Smith, de nummer 158 van de wereld.",
+        "summary": "Gerwyn Price heeft zich donderdag geblameerd op het WK darts in Londen. De enkelvoudig wereldkampioen verloor met 3-2 van de Australiër Raymond Smith, de nummer 158 van de wereld.",
         "imageUrl": "https://images.nu.nl/m/utwx7duarvxm_sqr256/996/0/3196/3196/oud-kampioen-price-blameert-zich-tegen-nummer-158-van-de-wereld-op-wk-darts.jpg"
       },
       {
@@ -21,7 +21,7 @@
         "title": "Ajax naar tussenronde Conference League na late goals Getafe, Twente profiteert",
         "url": "https://www.nu.nl/voetbal/6420278/ajax-naar-tussenronde-conference-league-na-late-goals-getafe-twente-profiteert.html",
         "date": "Thu, 17 Dec 2026 22:56:12 +0100",
-        "summary": "Ajax heeft donderdag met 1-2 verloren van Getafe en is daardoor veroordeeld tot de tussenronde in de Conference League. FC Twente profiteerde en gaat dankzij een 1-0-zege op Kairat Almaty rechtstreeks naar de achtste finales.",
+        "summary": "Ajax heeft donderdag met 1-2 verloren van Getafe en is daardoor veroordeeld tot de tussenronde van de Conference League. FC Twente profiteerde en gaat dankzij een 1-0-zege op Kairat Almaty rechtstreeks naar de achtste finales.",
         "imageUrl": "https://images.nu.nl/m/cjqxazhavoo4_sqr256/211/1/1199/1199/ajax-naar-tussenronde-conference-league-na-late-goals-getafe-twente-profiteert.jpg"
       },
       {
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "23:55",
+        "time": "02:55",
+        "mmHour": 0.29
+      },
+      {
+        "time": "03:00",
         "mmHour": 0.0
       },
       {
-        "time": "00:00",
+        "time": "03:05",
         "mmHour": 0.0
       },
       {
-        "time": "00:05",
+        "time": "03:10",
         "mmHour": 0.0
       },
       {
-        "time": "00:10",
+        "time": "03:15",
         "mmHour": 0.0
       },
       {
-        "time": "00:15",
+        "time": "03:20",
         "mmHour": 0.0
       },
       {
-        "time": "00:20",
+        "time": "03:25",
         "mmHour": 0.0
       },
       {
-        "time": "00:25",
+        "time": "03:30",
         "mmHour": 0.0
       },
       {
-        "time": "00:30",
+        "time": "03:35",
         "mmHour": 0.0
       },
       {
-        "time": "00:35",
+        "time": "03:40",
         "mmHour": 0.0
       },
       {
-        "time": "00:40",
+        "time": "03:45",
         "mmHour": 0.0
       },
       {
-        "time": "00:45",
+        "time": "03:50",
         "mmHour": 0.0
       },
       {
-        "time": "00:50",
+        "time": "03:55",
         "mmHour": 0.0
       },
       {
-        "time": "00:55",
+        "time": "04:00",
         "mmHour": 0.0
       },
       {
-        "time": "01:00",
+        "time": "04:05",
         "mmHour": 0.0
       },
       {
-        "time": "01:05",
+        "time": "04:10",
         "mmHour": 0.0
       },
       {
-        "time": "01:10",
+        "time": "04:15",
         "mmHour": 0.0
       },
       {
-        "time": "01:15",
+        "time": "04:20",
         "mmHour": 0.0
       },
       {
-        "time": "01:20",
+        "time": "04:25",
         "mmHour": 0.0
       },
       {
-        "time": "01:25",
+        "time": "04:30",
         "mmHour": 0.0
       },
       {
-        "time": "01:30",
+        "time": "04:35",
         "mmHour": 0.0
       },
       {
-        "time": "01:35",
-        "mmHour": 0.1
+        "time": "04:40",
+        "mmHour": 0.0
       },
       {
-        "time": "01:40",
-        "mmHour": 0.1
+        "time": "04:45",
+        "mmHour": 0.0
       },
       {
-        "time": "01:45",
-        "mmHour": 0.21
-      },
-      {
-        "time": "01:50",
+        "time": "04:50",
         "mmHour": 0.21
       }
     ],
-    "temperature": 8.8,
-    "description": "Zwaar bewolkt",
+    "temperature": 9.2,
+    "description": "Zwaar bewolkt en regen",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-17T22:50:44+00:00",
-    "rainUpdatedAt": "2026-12-17T22:50:44+00:00"
+    "weatherUpdatedAt": "2026-12-18T01:50:59+00:00",
+    "rainUpdatedAt": "2026-12-18T01:51:00+00:00"
   }
 }
