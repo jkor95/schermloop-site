@@ -1,8 +1,15 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-18T22:43:04+00:00",
+    "updatedAt": "2026-12-19T01:42:57+00:00",
     "headlines": [
+      {
+        "title": "Militair VS schuldig bevonden aan gokken met voorkennis op afzetten Maduro",
+        "url": "https://www.nu.nl/buitenland/6420405/militair-vs-schuldig-bevonden-aan-gokken-met-voorkennis-op-afzetten-maduro.html",
+        "date": "Fri, 18 Dec 2026 23:51:21 +0100",
+        "summary": "Een Amerikaanse militair van de speciale eenheden is vrijdag schuldig bevonden aan het wedden op het vertrek van de Venezolaanse leider Nicolás Maduro, kort voordat diens gevangenneming bekend werd. De 38-jarige Gannon van Dyke was betrokken bij de operatie om Maduro te grijpen.",
+        "imageUrl": "https://images.nu.nl/m/83yxib4abcy7_sqr256/289/1/1257/1257/militair-vs-schuldig-bevonden-aan-gokken-met-voorkennis-op-afzetten-maduro.jpg"
+      },
       {
         "title": "Van Gerwen worstelt zich met ontstoken oog langs Portugese timmerman op WK",
         "url": "https://www.nu.nl/darts/6420401/van-gerwen-worstelt-zich-met-ontstoken-oog-langs-portugese-timmerman-op-wk.html",
@@ -32,11 +39,11 @@
         "imageUrl": "https://images.nu.nl/m/svkxly0a8i7o_sqr256/79/1/449/449/dove-kat-miauwt-net-zo-hard-als-stofzuiger-en-zet-wereldrecord.jpg"
       },
       {
-        "title": "Live | WK darts | Van Gerwen ondanks oogontsteking door tegen Portugees",
-        "url": "https://www.nu.nl/sport-overig/6420390/wk-darts-van-gerwen-ondanks-oogontsteking-door-tegen-portugees.html",
+        "title": "Teruglezen | WK darts | Van Gerwen baalt van eigen spel én wind op podium na zege",
+        "url": "https://www.nu.nl/sport-overig/6420390/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.html",
         "date": "Fri, 18 Dec 2026 21:06:44 +0100",
         "summary": "Welkom in dit liveblog! Mijn naam is Hein Nooijens en ik houd je op de hoogte van alle ontwikkelingen tijdens deze avondsessie op het WK darts. Michael van Gerwen treft de Portugees José Marquês. Veel plezier!",
-        "imageUrl": "https://images.nu.nl/m/j87xwsaajly3_sqr256/556/0/2736/2736/wk-darts-van-gerwen-ondanks-oogontsteking-door-tegen-portugees.jpg"
+        "imageUrl": "https://images.nu.nl/m/3s1x5hcalm1e_sqr256/240/0/2094/2094/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.jpg"
       },
       {
         "title": "Rob Trip neemt afscheid van NOS-journaal: 'Ik wens u het aller- allerbeste'",
@@ -44,13 +51,6 @@
         "date": "Fri, 18 Dec 2026 20:36:26 +0100",
         "summary": "Rob Trip heeft vrijdagavond voor de laatste keer het NOS Journaal gepresenteerd. De 66-jarige presentator herhaalt in zijn afsluitende woorden dat hij het heerlijk vindt om met pensioen te gaan. \"Maar het was ook heerlijk om dit werk te doen.\"",
         "imageUrl": "https://images.nu.nl/m/vytxoweam7d8_sqr256/386/263/3371/3371/rob-trip-neemt-afscheid-van-nos-journaal-ik-wens-u-het-aller-allerbeste.jpg"
-      },
-      {
-        "title": "Video | Zo nam Rob Trip afscheid van het Achtuurjournaal: ‘Ik vind het heerlijk’",
-        "url": "https://www.nu.nl/333369/video/zo-nam-rob-trip-afscheid-van-het-achtuurjournaal-ik-vind-het-heerlijk.html",
-        "date": "Fri, 18 Dec 2026 20:33:17 +0100",
-        "summary": "",
-        "imageUrl": "https://images.nu.nl/m/ky7x7rga4rgt_sqr256/361/0/1080/1080/zo-nam-rob-trip-afscheid-van-het-achtuurjournaal-ik-vind-het-heerlijk.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "23:45",
+        "time": "02:40",
         "mmHour": 0.0
       },
       {
-        "time": "23:50",
+        "time": "02:45",
         "mmHour": 0.0
       },
       {
-        "time": "23:55",
+        "time": "02:50",
         "mmHour": 0.0
       },
       {
-        "time": "00:00",
+        "time": "02:55",
         "mmHour": 0.0
       },
       {
-        "time": "00:05",
+        "time": "03:00",
         "mmHour": 0.0
       },
       {
-        "time": "00:10",
+        "time": "03:05",
         "mmHour": 0.0
       },
       {
-        "time": "00:15",
+        "time": "03:10",
         "mmHour": 0.0
       },
       {
-        "time": "00:20",
+        "time": "03:15",
         "mmHour": 0.0
       },
       {
-        "time": "00:25",
+        "time": "03:20",
         "mmHour": 0.0
       },
       {
-        "time": "00:30",
+        "time": "03:25",
         "mmHour": 0.0
       },
       {
-        "time": "00:35",
+        "time": "03:30",
         "mmHour": 0.0
       },
       {
-        "time": "00:40",
+        "time": "03:35",
         "mmHour": 0.0
       },
       {
-        "time": "00:45",
+        "time": "03:40",
         "mmHour": 0.0
       },
       {
-        "time": "00:50",
+        "time": "03:45",
         "mmHour": 0.0
       },
       {
-        "time": "00:55",
+        "time": "03:50",
         "mmHour": 0.0
       },
       {
-        "time": "01:00",
+        "time": "03:55",
         "mmHour": 0.0
       },
       {
-        "time": "01:05",
+        "time": "04:00",
         "mmHour": 0.0
       },
       {
-        "time": "01:10",
+        "time": "04:05",
         "mmHour": 0.0
       },
       {
-        "time": "01:15",
+        "time": "04:10",
         "mmHour": 0.0
       },
       {
-        "time": "01:20",
+        "time": "04:15",
         "mmHour": 0.0
       },
       {
-        "time": "01:25",
+        "time": "04:20",
         "mmHour": 0.0
       },
       {
-        "time": "01:30",
+        "time": "04:25",
         "mmHour": 0.0
       },
       {
-        "time": "01:35",
+        "time": "04:30",
         "mmHour": 0.0
       },
       {
-        "time": "01:40",
+        "time": "04:35",
         "mmHour": 0.0
       }
     ],
-    "temperature": 9.7,
+    "temperature": 8.8,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-18T22:43:04+00:00",
-    "rainUpdatedAt": "2026-12-18T22:43:05+00:00"
+    "weatherUpdatedAt": "2026-12-19T01:42:57+00:00",
+    "rainUpdatedAt": "2026-12-19T01:42:57+00:00"
   }
 }
