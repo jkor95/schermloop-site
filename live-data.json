@@ -1,14 +1,49 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-19T01:42:57+00:00",
+    "updatedAt": "2026-12-19T07:00:36+00:00",
     "headlines": [
       {
-        "title": "Militair VS schuldig bevonden aan gokken met voorkennis op afzetten Maduro",
-        "url": "https://www.nu.nl/buitenland/6420405/militair-vs-schuldig-bevonden-aan-gokken-met-voorkennis-op-afzetten-maduro.html",
+        "title": "4 Nederlanders overgeleverd aan Duitsland om betrokkenheid bij reeks plofkraken",
+        "url": "https://www.nu.nl/buitenland/6420410/4-nederlanders-overgeleverd-aan-duitsland-om-betrokkenheid-bij-reeks-plofkraken.html",
+        "date": "Sat, 19 Dec 2026 07:49:39 +0100",
+        "summary": "Vier mannen uit Nederland die worden verdacht van betrokkenheid bij zeker zes plofkraken, zijn overgeleverd aan Duitse justitie. Daar zitten ze momenteel vast, meldt de Duitse politie.",
+        "imageUrl": "https://images.nu.nl/m/fj4x9n8annqc_sqr256/620/0/1406/1406/4-nederlanders-overgeleverd-aan-duitsland-om-betrokkenheid-bij-reeks-plofkraken.jpg"
+      },
+      {
+        "title": "Leeuwenshirt Van Gerwen valt in de smaak: 'Enzo Knol appte vanuit ziekenhuis'",
+        "url": "https://www.nu.nl/darts/6420407/leeuwenshirt-van-gerwen-valt-in-de-smaak-enzo-knol-appte-vanuit-ziekenhuis.html",
+        "date": "Sat, 19 Dec 2026 07:00:44 +0100",
+        "summary": "Ondanks een ontstoken rechteroog boekte Michael van Gerwen vrijdag een eenvoudige zege op de Portugees Jose Marques. 'Mighty Mike' gooide in een nieuw shirt, waar bekende Nederlanders fan van blijken.",
+        "imageUrl": "https://images.nu.nl/m/s9axv6lalpw8_sqr256/1604/0/3196/3196/leeuwenshirt-van-gerwen-valt-in-de-smaak-enzo-knol-appte-vanuit-ziekenhuis.jpg"
+      },
+      {
+        "title": "Explainer | Poetins economische praatjes krijgen tegenspraak: 'Je ziet barsten'",
+        "url": "https://www.nu.nl/333346/video/poetins-economische-praatjes-krijgen-tegenspraak-je-ziet-barsten.html",
+        "date": "Sat, 19 Dec 2026 06:00:53 +0100",
+        "summary": "",
+        "imageUrl": "https://images.nu.nl/m/wlvx95hapv4u_sqr256/179/0/1438/1438/poetins-economische-praatjes-krijgen-tegenspraak-je-ziet-barsten.jpg"
+      },
+      {
+        "title": "Rotterdamse haven vangt crisis na crisis op, maar de rek is er niet onbeperkt",
+        "url": "https://www.nu.nl/economie/6419323/rotterdamse-haven-vangt-crisis-na-crisis-op-maar-de-rek-is-er-niet-onbeperkt.html",
+        "date": "Sat, 19 Dec 2026 06:00:19 +0100",
+        "summary": "Oorlogen, handelsspanningen en andere crises dwingen de Rotterdamse haven zich voortdurend aan te passen. De aanvoer van olie en containers gaat door, maar ondertussen komt de Europese industrie steeds verder in de knel en groeit de dreiging van cyberaanvallen.",
+        "imageUrl": "https://images.nu.nl/m/mwdxnxxan9dv_sqr256/182/0/1000/1000/rotterdamse-haven-vangt-crisis-na-crisis-op-maar-de-rek-is-er-niet-onbeperkt.jpg"
+      },
+      {
+        "title": "Twee tieners aangehouden na elf aangiftes van aanranding in Amsterdam-Oost",
+        "url": "https://www.nu.nl/binnenland/6420409/twee-tieners-aangehouden-na-elf-aangiftes-van-aanranding-in-amsterdam-oost.html",
+        "date": "Sat, 19 Dec 2026 05:18:07 +0100",
+        "summary": "De politie heeft een zeventienjarige jongen en een achttienjarige man aangehouden na meerdere aanrandingen in Amsterdam-Oost. De afgelopen twee maanden zouden elf vrouwen aangifte hebben gedaan van aanranding.",
+        "imageUrl": "https://images.nu.nl/m/qxlxt0ga213a_sqr256/1150/540/4792/4792/twee-tieners-aangehouden-na-elf-aangiftes-van-aanranding-in-amsterdam-oost.jpg"
+      },
+      {
+        "title": "Militair VS schuldig in zaak over gokken met voorkennis op afzetten Maduro",
+        "url": "https://www.nu.nl/buitenland/6420405/militair-vs-schuldig-in-zaak-over-gokken-met-voorkennis-op-afzetten-maduro.html",
         "date": "Fri, 18 Dec 2026 23:51:21 +0100",
-        "summary": "Een Amerikaanse militair van de speciale eenheden is vrijdag schuldig bevonden aan het wedden op het vertrek van de Venezolaanse leider Nicolás Maduro, kort voordat diens gevangenneming bekend werd. De 38-jarige Gannon van Dyke was betrokken bij de operatie om Maduro te grijpen.",
-        "imageUrl": "https://images.nu.nl/m/83yxib4abcy7_sqr256/289/1/1257/1257/militair-vs-schuldig-bevonden-aan-gokken-met-voorkennis-op-afzetten-maduro.jpg"
+        "summary": "Een Amerikaanse militair van de speciale eenheden is vrijdag schuldig bevonden in de zaak over het wedden op het vertrek van de Venezolaanse leider Nicolás Maduro, kort voordat diens gevangenneming bekend werd.",
+        "imageUrl": "https://images.nu.nl/m/83yxib4abcy7_sqr256/289/1/1257/1257/militair-vs-schuldig-in-zaak-over-gokken-met-voorkennis-op-afzetten-maduro.jpg"
       },
       {
         "title": "Van Gerwen worstelt zich met ontstoken oog langs Portugese timmerman op WK",
@@ -16,41 +51,6 @@
         "date": "Fri, 18 Dec 2026 22:50:55 +0100",
         "summary": "Michael van Gerwen is vrijdag stroef aan het WK darts in Londen begonnen. De drievoudig wereldkampioen won de openingspartij tegen de Portugese timmerman José Marquês weliswaar met 3-0, maar kon niet overtuigen. Bovendien kampte Van Gerwen met een oogontsteking.",
         "imageUrl": "https://images.nu.nl/m/rrfxkpda2eej_sqr256/924/119/3304/3304/van-gerwen-worstelt-zich-met-ontstoken-oog-langs-portugese-timmerman-op-wk.jpg"
-      },
-      {
-        "title": "Luigi Mangione krijgt ruim 35 jaar cel voor doden Amerikaanse verzekeringstopman",
-        "url": "https://www.nu.nl/buitenland/6420319/luigi-mangione-krijgt-ruim-35-jaar-cel-voor-doden-amerikaanse-verzekeringstopman.html",
-        "date": "Fri, 18 Dec 2026 22:29:05 +0100",
-        "summary": "Luigi Mangione is vrijdag veroordeeld tot een celstraf van ruim 35 jaar voor het doodschieten van Brian Thompson. De 28-jarige Mangione bekende in augustus dat hij de topman van het Amerikaanse verzekeringsbedrijf UnitedHealthcare had doodgeschoten.",
-        "imageUrl": "https://images.nu.nl/m/h49x309asw7r_sqr256/903/0/2664/2664/luigi-mangione-krijgt-ruim-35-jaar-cel-voor-doden-amerikaanse-verzekeringstopman.jpg"
-      },
-      {
-        "title": "Chimpansee (35) krijgt als eerste van zijn soort een pacemaker",
-        "url": "https://www.nu.nl/dieren/6420396/chimpansee-35-krijgt-als-eerste-van-zijn-soort-een-pacemaker.html",
-        "date": "Fri, 18 Dec 2026 21:29:17 +0100",
-        "summary": "De 35-jarige chimpansee Roger heeft als eerste van zijn soort een pacemaker gekregen. De historische ingreep was nodig omdat bij het dier een opvallend lage hartslag werd vastgesteld. De operatie verliep succesvol en de chimpansee is inmiddels hersteld.",
-        "imageUrl": "https://images.nu.nl/m/vj9xglqao6q7_sqr256/8/0/424/424/chimpansee-35-krijgt-als-eerste-van-zijn-soort-een-pacemaker.jpg"
-      },
-      {
-        "title": "Dove kat miauwt net zo hard als stofzuiger en zet wereldrecord",
-        "url": "https://www.nu.nl/opmerkelijk/6420391/dove-kat-miauwt-net-zo-hard-als-stofzuiger-en-zet-wereldrecord.html",
-        "date": "Fri, 18 Dec 2026 21:16:22 +0100",
-        "summary": "De dove kat Donut uit de Engelse stad Nottingham mag zich de luidste huiskat ter wereld noemen. Het huisdier miauwde in het bijzijn van waarnemers van Guinness World Records. Donuts geluidsniveau is vergelijkbaar met dat van een stofzuiger.",
-        "imageUrl": "https://images.nu.nl/m/svkxly0a8i7o_sqr256/79/1/449/449/dove-kat-miauwt-net-zo-hard-als-stofzuiger-en-zet-wereldrecord.jpg"
-      },
-      {
-        "title": "Teruglezen | WK darts | Van Gerwen baalt van eigen spel én wind op podium na zege",
-        "url": "https://www.nu.nl/sport-overig/6420390/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.html",
-        "date": "Fri, 18 Dec 2026 21:06:44 +0100",
-        "summary": "Welkom in dit liveblog! Mijn naam is Hein Nooijens en ik houd je op de hoogte van alle ontwikkelingen tijdens deze avondsessie op het WK darts. Michael van Gerwen treft de Portugees José Marquês. Veel plezier!",
-        "imageUrl": "https://images.nu.nl/m/3s1x5hcalm1e_sqr256/240/0/2094/2094/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.jpg"
-      },
-      {
-        "title": "Rob Trip neemt afscheid van NOS-journaal: 'Ik wens u het aller- allerbeste'",
-        "url": "https://www.nu.nl/media/6420374/rob-trip-neemt-afscheid-van-nos-journaal-ik-wens-u-het-aller-allerbeste.html",
-        "date": "Fri, 18 Dec 2026 20:36:26 +0100",
-        "summary": "Rob Trip heeft vrijdagavond voor de laatste keer het NOS Journaal gepresenteerd. De 66-jarige presentator herhaalt in zijn afsluitende woorden dat hij het heerlijk vindt om met pensioen te gaan. \"Maar het was ook heerlijk om dit werk te doen.\"",
-        "imageUrl": "https://images.nu.nl/m/vytxoweam7d8_sqr256/386/263/3371/3371/rob-trip-neemt-afscheid-van-nos-journaal-ik-wens-u-het-aller-allerbeste.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "02:40",
+        "time": "08:00",
+        "mmHour": 0.49
+      },
+      {
+        "time": "08:05",
+        "mmHour": 0.1
+      },
+      {
+        "time": "08:10",
         "mmHour": 0.0
       },
       {
-        "time": "02:45",
+        "time": "08:15",
         "mmHour": 0.0
       },
       {
-        "time": "02:50",
+        "time": "08:20",
         "mmHour": 0.0
       },
       {
-        "time": "02:55",
+        "time": "08:25",
         "mmHour": 0.0
       },
       {
-        "time": "03:00",
+        "time": "08:30",
         "mmHour": 0.0
       },
       {
-        "time": "03:05",
+        "time": "08:35",
         "mmHour": 0.0
       },
       {
-        "time": "03:10",
+        "time": "08:40",
         "mmHour": 0.0
       },
       {
-        "time": "03:15",
-        "mmHour": 0.0
+        "time": "08:45",
+        "mmHour": 0.1
       },
       {
-        "time": "03:20",
-        "mmHour": 0.0
+        "time": "08:50",
+        "mmHour": 0.1
       },
       {
-        "time": "03:25",
-        "mmHour": 0.0
+        "time": "08:55",
+        "mmHour": 0.21
       },
       {
-        "time": "03:30",
-        "mmHour": 0.0
+        "time": "09:00",
+        "mmHour": 0.21
       },
       {
-        "time": "03:35",
-        "mmHour": 0.0
+        "time": "09:05",
+        "mmHour": 0.29
       },
       {
-        "time": "03:40",
-        "mmHour": 0.0
+        "time": "09:10",
+        "mmHour": 0.39
       },
       {
-        "time": "03:45",
-        "mmHour": 0.0
+        "time": "09:15",
+        "mmHour": 0.6
       },
       {
-        "time": "03:50",
-        "mmHour": 0.0
+        "time": "09:20",
+        "mmHour": 0.49
       },
       {
-        "time": "03:55",
-        "mmHour": 0.0
+        "time": "09:25",
+        "mmHour": 0.6
       },
       {
-        "time": "04:00",
-        "mmHour": 0.0
+        "time": "09:30",
+        "mmHour": 0.7
       },
       {
-        "time": "04:05",
-        "mmHour": 0.0
+        "time": "09:35",
+        "mmHour": 0.81
       },
       {
-        "time": "04:10",
-        "mmHour": 0.0
+        "time": "09:40",
+        "mmHour": 0.93
       },
       {
-        "time": "04:15",
-        "mmHour": 0.0
+        "time": "09:45",
+        "mmHour": 0.93
       },
       {
-        "time": "04:20",
-        "mmHour": 0.0
+        "time": "09:50",
+        "mmHour": 0.81
       },
       {
-        "time": "04:25",
-        "mmHour": 0.0
-      },
-      {
-        "time": "04:30",
-        "mmHour": 0.0
-      },
-      {
-        "time": "04:35",
-        "mmHour": 0.0
+        "time": "09:55",
+        "mmHour": 0.7
       }
     ],
-    "temperature": 8.8,
+    "temperature": 8.5,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-19T01:42:57+00:00",
-    "rainUpdatedAt": "2026-12-19T01:42:57+00:00"
+    "weatherUpdatedAt": "2026-12-19T07:00:36+00:00",
+    "rainUpdatedAt": "2026-12-19T07:00:36+00:00"
   }
 }
