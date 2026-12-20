@@ -1,7 +1,7 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-19T23:25:53+00:00",
+    "updatedAt": "2026-12-20T02:11:47+00:00",
     "headlines": [
       {
         "title": "Aanhangers van oud-premier Netanyahu clashen met politie in Tel Aviv",
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "00:25",
+        "time": "03:15",
         "mmHour": 0.0
       },
       {
-        "time": "00:30",
+        "time": "03:20",
         "mmHour": 0.0
       },
       {
-        "time": "00:35",
+        "time": "03:25",
         "mmHour": 0.0
       },
       {
-        "time": "00:40",
+        "time": "03:30",
         "mmHour": 0.0
       },
       {
-        "time": "00:45",
+        "time": "03:35",
         "mmHour": 0.0
       },
       {
-        "time": "00:50",
+        "time": "03:40",
         "mmHour": 0.0
       },
       {
-        "time": "00:55",
+        "time": "03:45",
         "mmHour": 0.0
       },
       {
-        "time": "01:00",
+        "time": "03:50",
         "mmHour": 0.0
       },
       {
-        "time": "01:05",
+        "time": "03:55",
         "mmHour": 0.0
       },
       {
-        "time": "01:10",
+        "time": "04:00",
         "mmHour": 0.0
       },
       {
-        "time": "01:15",
+        "time": "04:05",
         "mmHour": 0.0
       },
       {
-        "time": "01:20",
+        "time": "04:10",
         "mmHour": 0.0
       },
       {
-        "time": "01:25",
+        "time": "04:15",
         "mmHour": 0.0
       },
       {
-        "time": "01:30",
+        "time": "04:20",
         "mmHour": 0.0
       },
       {
-        "time": "01:35",
+        "time": "04:25",
         "mmHour": 0.0
       },
       {
-        "time": "01:40",
+        "time": "04:30",
         "mmHour": 0.0
       },
       {
-        "time": "01:45",
+        "time": "04:35",
         "mmHour": 0.0
       },
       {
-        "time": "01:50",
+        "time": "04:40",
         "mmHour": 0.0
       },
       {
-        "time": "01:55",
+        "time": "04:45",
         "mmHour": 0.0
       },
       {
-        "time": "02:00",
+        "time": "04:50",
         "mmHour": 0.0
       },
       {
-        "time": "02:05",
+        "time": "04:55",
         "mmHour": 0.0
       },
       {
-        "time": "02:10",
+        "time": "05:00",
         "mmHour": 0.0
       },
       {
-        "time": "02:15",
+        "time": "05:05",
         "mmHour": 0.0
       },
       {
-        "time": "02:20",
+        "time": "05:10",
         "mmHour": 0.0
       }
     ],
-    "temperature": 7.9,
+    "temperature": 7.7,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-19T23:25:53+00:00",
-    "rainUpdatedAt": "2026-12-19T23:25:54+00:00"
+    "weatherUpdatedAt": "2026-12-20T02:11:48+00:00",
+    "rainUpdatedAt": "2026-12-20T02:11:49+00:00"
   }
 }
