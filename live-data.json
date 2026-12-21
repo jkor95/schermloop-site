@@ -1,14 +1,28 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-20T22:01:27+00:00",
+    "updatedAt": "2026-12-21T01:10:14+00:00",
     "headlines": [
       {
-        "title": "VS zet vaart achter strengere exportregels chipmachines na NVIDIA-schandaal",
-        "url": "https://www.nu.nl/economie/6420554/vs-zet-vaart-achter-strengere-exportregels-chipmachines-na-nvidia-schandaal.html",
+        "title": "Thaise politie vindt 120 gevangengenomen migranten op onbewoond eiland",
+        "url": "https://www.nu.nl/buitenland/6420558/thaise-politie-vindt-120-gevangengenomen-migranten-op-onbewoond-eiland.html",
+        "date": "Mon, 21 Dec 2026 00:35:30 +0100",
+        "summary": "De Thaise politie heeft meer dan 120 gevangengenomen migranten gevonden op een onbewoond eiland. De migranten werden ontdekt nadat twee wisten te ontsnappen en naar het vaste land waren gezwommen. Ze werden onder slechte omstandigheden vastgehouden en mishandeld.",
+        "imageUrl": "https://images.nu.nl/m/oq8xqnsakw0i_sqr256/40/0/1077/1077/thaise-politie-vindt-120-gevangengenomen-migranten-op-onbewoond-eiland.jpg"
+      },
+      {
+        "title": "Dartster Beau Greaves doet het weer op WK: 'Dit vergeet ik nooit meer'",
+        "url": "https://www.nu.nl/darts/6420552/dartster-beau-greaves-doet-het-weer-op-wk-dit-vergeet-ik-nooit-meer.html",
+        "date": "Sun, 20 Dec 2026 23:30:23 +0100",
+        "summary": "Beau Greaves straalde zondag na haar bijzondere comeback tegen Gabriel Clemens (3-2). Voor 'Beau 'n Arrow' is er met de zege een last van haar schouders gevallen, ook al mag ze waarschijnlijk niet meer op de vrouwentour spelen.",
+        "imageUrl": "https://images.nu.nl/m/if4x1e9a9enn_sqr256/602/0/1598/1598/dartster-beau-greaves-doet-het-weer-op-wk-dit-vergeet-ik-nooit-meer.jpg"
+      },
+      {
+        "title": "Amerikaanse Senaat akkoord met exportregels die ASML kunnen dwarszitten",
+        "url": "https://www.nu.nl/economie/6420554/amerikaanse-senaat-akkoord-met-exportregels-die-asml-kunnen-dwarszitten.html",
         "date": "Sun, 20 Dec 2026 22:49:56 +0100",
         "summary": "De Amerikaanse Senaat heeft zondag nieuwe wetgeving aangenomen om de export van computerchips naar het buitenland te beperken. Naar verwachting stemt het Huis van Afgevaardigden maandag ook in. Dat heeft mogelijk grote gevolgen voor de Nederlandse chipmachinebouwer ASML.",
-        "imageUrl": "https://images.nu.nl/m/ucex34nakq24_sqr256/495/13/1762/1762/vs-zet-vaart-achter-strengere-exportregels-chipmachines-na-nvidia-schandaal.jpg"
+        "imageUrl": "https://images.nu.nl/m/ucex34nakq24_sqr256/495/13/1762/1762/amerikaanse-senaat-akkoord-met-exportregels-die-asml-kunnen-dwarszitten.jpg"
       },
       {
         "title": "Drie mensen in Gaza omgekomen bij Israëlische luchtaanval, baby sterft door kou",
@@ -18,11 +32,11 @@
         "imageUrl": "https://images.nu.nl/m/34oxoggaajst_sqr256/1267/0/3667/3667/drie-mensen-in-gaza-omgekomen-bij-israelische-luchtaanval-baby-sterft-door-kou.jpg"
       },
       {
-        "title": "Dartster Beau Greaves dendert door op WK na spectaculaire comeback",
-        "url": "https://www.nu.nl/darts/6420551/dartster-beau-greaves-dendert-door-op-wk-na-spectaculaire-comeback.html",
+        "title": "Dartster Beau Greaves dendert door op WK, ook gemaskerde Luke Littler wint",
+        "url": "https://www.nu.nl/darts/6420551/dartster-beau-greaves-dendert-door-op-wk-ook-gemaskerde-luke-littler-wint.html",
         "date": "Sun, 20 Dec 2026 22:00:24 +0100",
-        "summary": "Beau Greaves heeft zondag de derde ronde van het WK darts bereikt. De Engelse speelster versloeg Gabriel Clemens dankzij een sensationele comeback: 3-2. Ze evenaart de prestatie van Fallon Sherrock van zeven jaar geleden.",
-        "imageUrl": "https://images.nu.nl/m/yzdxrbbag9ml_sqr256/773/0/3311/3311/dartster-beau-greaves-dendert-door-op-wk-na-spectaculaire-comeback.jpg"
+        "summary": "Beau Greaves heeft zondag de derde ronde van het WK darts bereikt. De Engelse speelster versloeg Gabriel Clemens dankzij een sensationele comeback: 3-2. Ook titelverdediger Luke Littler boekte een overwinning. Hij had een opvallende opkomst.",
+        "imageUrl": "https://images.nu.nl/m/tnsxkykatpj7_sqr256/119/0/709/709/dartster-beau-greaves-dendert-door-op-wk-ook-gemaskerde-luke-littler-wint.jpg"
       },
       {
         "title": "Koploper PSV profiteert optimaal van misstap Ajax met magere zege op PEC",
@@ -37,20 +51,6 @@
         "date": "Sun, 20 Dec 2026 21:17:25 +0100",
         "summary": "Mona Keijzer krijgt er twee zetels bij in de Tweede Kamer. Shanna Schilder en Tamara ten Hove stappen uit Groep Markuszower en nemen hun zetels mee naar de kersverse partij van Keijzer.",
         "imageUrl": "https://images.nu.nl/m/my7xpfaa69do_sqr256/0/0/3756/3756/twee-kamerleden-verlaten-groep-markuszower-en-voegen-zich-bij-mona-keijzer.jpg"
-      },
-      {
-        "title": "Video | Kevin Doets gooit net geen negendarter door gemiste dubbel 12",
-        "url": "https://www.nu.nl/333422/video/kevin-doets-gooit-net-geen-negendarter-door-gemiste-dubbel-12.html",
-        "date": "Sun, 20 Dec 2026 21:09:20 +0100",
-        "summary": "",
-        "imageUrl": "https://images.nu.nl/m/5nkx711a4e4w_sqr256/185/0/859/859/kevin-doets-gooit-net-geen-negendarter-door-gemiste-dubbel-12.jpg"
-      },
-      {
-        "title": "Doets bereikt derde ronde WK darts na missen dubbel 12 voor negendarter",
-        "url": "https://www.nu.nl/darts/6420544/doets-bereikt-derde-ronde-wk-darts-na-missen-dubbel-12-voor-negendarter.html",
-        "date": "Sun, 20 Dec 2026 21:01:22 +0100",
-        "summary": "Kevin Doets heeft zondag de derde ronde van het WK darts in Londen bereikt. De Nederlander miste de dubbel 12 om een negendarter te gooien, maar won wel van Connor Scutt.",
-        "imageUrl": "https://images.nu.nl/m/zv0xu7ia5l7f_sqr256/802/0/3196/3196/doets-bereikt-derde-ronde-wk-darts-na-missen-dubbel-12-voor-negendarter.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "23:00",
+        "time": "02:10",
         "mmHour": 0.0
       },
       {
-        "time": "23:05",
+        "time": "02:15",
         "mmHour": 0.0
       },
       {
-        "time": "23:10",
+        "time": "02:20",
         "mmHour": 0.0
       },
       {
-        "time": "23:15",
+        "time": "02:25",
         "mmHour": 0.0
       },
       {
-        "time": "23:20",
+        "time": "02:30",
         "mmHour": 0.0
       },
       {
-        "time": "23:25",
+        "time": "02:35",
         "mmHour": 0.0
       },
       {
-        "time": "23:30",
+        "time": "02:40",
         "mmHour": 0.0
       },
       {
-        "time": "23:35",
+        "time": "02:45",
         "mmHour": 0.0
       },
       {
-        "time": "23:40",
+        "time": "02:50",
         "mmHour": 0.0
       },
       {
-        "time": "23:45",
+        "time": "02:55",
         "mmHour": 0.0
       },
       {
-        "time": "23:50",
+        "time": "03:00",
         "mmHour": 0.0
       },
       {
-        "time": "23:55",
+        "time": "03:05",
         "mmHour": 0.0
       },
       {
-        "time": "00:00",
+        "time": "03:10",
         "mmHour": 0.0
       },
       {
-        "time": "00:05",
+        "time": "03:15",
         "mmHour": 0.0
       },
       {
-        "time": "00:10",
+        "time": "03:20",
         "mmHour": 0.0
       },
       {
-        "time": "00:15",
+        "time": "03:25",
         "mmHour": 0.0
       },
       {
-        "time": "00:20",
+        "time": "03:30",
         "mmHour": 0.0
       },
       {
-        "time": "00:25",
+        "time": "03:35",
         "mmHour": 0.0
       },
       {
-        "time": "00:30",
+        "time": "03:40",
         "mmHour": 0.0
       },
       {
-        "time": "00:35",
+        "time": "03:45",
         "mmHour": 0.0
       },
       {
-        "time": "00:40",
+        "time": "03:50",
         "mmHour": 0.0
       },
       {
-        "time": "00:45",
+        "time": "03:55",
         "mmHour": 0.0
       },
       {
-        "time": "00:50",
+        "time": "04:00",
         "mmHour": 0.0
       },
       {
-        "time": "00:55",
+        "time": "04:05",
         "mmHour": 0.0
       }
     ],
-    "temperature": 6.9,
-    "description": "Zwaar bewolkt",
+    "temperature": 7.3,
+    "description": "Afwisselend bewolkt met lokaal mist(banken)",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-20T22:01:28+00:00",
-    "rainUpdatedAt": "2026-12-20T22:01:28+00:00"
+    "weatherUpdatedAt": "2026-12-21T01:10:14+00:00",
+    "rainUpdatedAt": "2026-12-21T01:10:15+00:00"
   }
 }
