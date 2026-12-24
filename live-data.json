@@ -1,14 +1,28 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-23T22:07:46+00:00",
+    "updatedAt": "2026-12-24T02:35:14+00:00",
     "headlines": [
       {
-        "title": "Van Gerwen verslaat Barry en is zesde Nederlander in derde ronde op WK darts",
-        "url": "https://www.nu.nl/darts/6420858/van-gerwen-verslaat-barry-en-is-zesde-nederlander-in-derde-ronde-op-wk-darts.html",
+        "title": "Tim de Wit sluit laatste aflevering van het jaar af met woorden voor Jeroen Pauw",
+        "url": "https://www.nu.nl/media/6420863/tim-de-wit-sluit-laatste-aflevering-van-het-jaar-af-met-woorden-voor-jeroen-pauw.html",
+        "date": "Wed, 23 Dec 2026 23:45:29 +0100",
+        "summary": "In Pauw & De Wit stond presentator Tim de Wit woensdagavond stil bij het fietsongeluk waarbij Jeroen Pauw ernstig gewond raakte. De Wit sloot de laatste uitzending van het jaar af door te zeggen dat de hele ploeg aan hem denkt.",
+        "imageUrl": "https://images.nu.nl/m/ijvxubhagt4o_sqr256/949/0/4312/4312/tim-de-wit-sluit-laatste-aflevering-van-het-jaar-af-met-woorden-voor-jeroen-pauw.jpg"
+      },
+      {
+        "title": "Advocaten Quincy Promes gaan in cassatie na uitspraak hof",
+        "url": "https://www.nu.nl/misdaad/6420861/advocaten-quincy-promes-gaan-in-cassatie-na-uitspraak-hof.html",
+        "date": "Wed, 23 Dec 2026 23:20:58 +0100",
+        "summary": "Advocaten Geert-Jan en Carry Knoops willen dat de Hoge Raad naar de strafzaak van Quincy Promes gaat kijken. Het tweetal liet woensdagavond bij Pauw & De Wit weten dat ze in cassatie gaan na de uitspraak van het gerechtshof.",
+        "imageUrl": "https://images.nu.nl/m/j2sxst5a0v97_sqr256/1731/10/3819/3819/advocaten-quincy-promes-gaan-in-cassatie-na-uitspraak-hof.jpg"
+      },
+      {
+        "title": "Van Gerwen overleeft test tegen Barry en staat in derde ronde op WK darts",
+        "url": "https://www.nu.nl/darts/6420858/van-gerwen-overleeft-test-tegen-barry-en-staat-in-derde-ronde-op-wk-darts.html",
         "date": "Wed, 23 Dec 2026 22:38:40 +0100",
         "summary": "Michael van Gerwen heeft woensdag de derde ronde van het WK darts bereikt. De drievoudig wereldkampioen had het niet gemakkelijk tegen de Ier Keane Barry, maar zegevierde wel: 3-1.",
-        "imageUrl": "https://images.nu.nl/m/z1gxqsoa3z7m_sqr256/852/0/2733/2733/van-gerwen-verslaat-barry-en-is-zesde-nederlander-in-derde-ronde-op-wk-darts.jpg"
+        "imageUrl": "https://images.nu.nl/m/z1gxqsoa3z7m_sqr256/852/0/2733/2733/van-gerwen-overleeft-test-tegen-barry-en-staat-in-derde-ronde-op-wk-darts.jpg"
       },
       {
         "title": "VN krijgt met Catherine Pollard voor het eerst vrouwelijke secretaris-generaal",
@@ -37,20 +51,6 @@
         "date": "Wed, 23 Dec 2026 20:43:50 +0100",
         "summary": "Het kerstbestand tussen Rusland en Oekraïne is woensdagavond ingegaan. Het idee van het bestand is dat beide landen tijdens de feestdagen geen geweld plegen. De dag voordat het bestand van kracht werd, verliep nog bijzonder bloedig.",
         "imageUrl": "https://images.nu.nl/m/80mx1z4aqgip_sqr256/1365/0/5182/5182/kerstbestand-tussen-oekraine-en-rusland-van-start-na-bloedige-dag.jpg"
-      },
-      {
-        "title": "AfD maakt veroordeelde die over linkse betoger reed stafchef in Saksen-Anhalt",
-        "url": "https://www.nu.nl/buitenland/6420850/afd-maakt-veroordeelde-die-over-linkse-betoger-reed-stafchef-in-saksen-anhalt.html",
-        "date": "Wed, 23 Dec 2026 20:39:40 +0100",
-        "summary": "AfD in Saksen-Anhalt heeft een omstreden figuur benoemd tot stafchef binnen het ministerie van Justitie in die Duitse deelstaat. Felix Cassel werd veroordeeld tot een voorwaardelijke celstraf nadat hij over een linkse demonstrant was gereden.",
-        "imageUrl": "https://images.nu.nl/m/52rx579alzo0_sqr256/666/0/3180/3180/afd-maakt-veroordeelde-die-over-linkse-betoger-reed-stafchef-in-saksen-anhalt.jpg"
-      },
-      {
-        "title": "Glazen Huis-dj's met tussenstand van 12 miljoen euro nog op koers voor record",
-        "url": "https://www.nu.nl/media/6420847/glazen-huis-djs-met-tussenstand-van-12-miljoen-euro-nog-op-koers-voor-record.html",
-        "date": "Wed, 23 Dec 2026 20:31:03 +0100",
-        "summary": "De NPO 3FM-dj's in het Glazen Huis in Arnhem hebben tot en met woensdagavond al iets meer dan 12 miljoen euro opgehaald. Serious Request ligt daarmee op koers om dicht bij het recordbedrag van vorig jaar te komen.",
-        "imageUrl": "https://images.nu.nl/m/35rx28zabg82_sqr256/0/3/4364/4364/glazen-huis-djs-met-tussenstand-van-12-miljoen-euro-nog-op-koers-voor-record.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "23:10",
+        "time": "03:35",
         "mmHour": 0.0
       },
       {
-        "time": "23:15",
+        "time": "03:40",
         "mmHour": 0.0
       },
       {
-        "time": "23:20",
+        "time": "03:45",
         "mmHour": 0.0
       },
       {
-        "time": "23:25",
+        "time": "03:50",
         "mmHour": 0.0
       },
       {
-        "time": "23:30",
+        "time": "03:55",
         "mmHour": 0.0
       },
       {
-        "time": "23:35",
+        "time": "04:00",
         "mmHour": 0.0
       },
       {
-        "time": "23:40",
+        "time": "04:05",
         "mmHour": 0.0
       },
       {
-        "time": "23:45",
+        "time": "04:10",
         "mmHour": 0.0
       },
       {
-        "time": "23:50",
+        "time": "04:15",
         "mmHour": 0.0
       },
       {
-        "time": "23:55",
+        "time": "04:20",
         "mmHour": 0.0
       },
       {
-        "time": "00:00",
+        "time": "04:25",
         "mmHour": 0.0
       },
       {
-        "time": "00:05",
+        "time": "04:30",
         "mmHour": 0.0
       },
       {
-        "time": "00:10",
+        "time": "04:35",
         "mmHour": 0.0
       },
       {
-        "time": "00:15",
+        "time": "04:40",
         "mmHour": 0.0
       },
       {
-        "time": "00:20",
+        "time": "04:45",
         "mmHour": 0.0
       },
       {
-        "time": "00:25",
+        "time": "04:50",
         "mmHour": 0.0
       },
       {
-        "time": "00:30",
+        "time": "04:55",
         "mmHour": 0.0
       },
       {
-        "time": "00:35",
+        "time": "05:00",
         "mmHour": 0.0
       },
       {
-        "time": "00:40",
+        "time": "05:05",
         "mmHour": 0.0
       },
       {
-        "time": "00:45",
+        "time": "05:10",
         "mmHour": 0.0
       },
       {
-        "time": "00:50",
+        "time": "05:15",
         "mmHour": 0.0
       },
       {
-        "time": "00:55",
+        "time": "05:20",
         "mmHour": 0.0
       },
       {
-        "time": "01:00",
+        "time": "05:25",
         "mmHour": 0.0
       },
       {
-        "time": "01:05",
-        "mmHour": 0.0
+        "time": "05:30",
+        "mmHour": 0.1
       }
     ],
-    "temperature": 11.1,
+    "temperature": 11.7,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-23T22:07:46+00:00",
-    "rainUpdatedAt": "2026-12-23T22:07:47+00:00"
+    "weatherUpdatedAt": "2026-12-24T02:35:14+00:00",
+    "rainUpdatedAt": "2026-12-24T02:35:15+00:00"
   }
 }
