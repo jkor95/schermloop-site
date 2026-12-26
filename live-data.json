@@ -1,14 +1,28 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-26T00:58:05+00:00",
+    "updatedAt": "2026-12-26T07:08:08+00:00",
     "headlines": [
       {
-        "title": "Grote politie-inzet wegens gijzelingssituatie in tbs-kliniek Nijmegen",
-        "url": "https://www.nu.nl/binnenland/6421013/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.html",
+        "title": "Kyiv meteen na aflopen kerstbestand aangevallen door Rusland",
+        "url": "https://www.nu.nl/buitenland/6421016/kyiv-meteen-na-aflopen-kerstbestand-aangevallen-door-rusland.html",
+        "date": "Sat, 26 Dec 2026 07:02:57 +0100",
+        "summary": "Meteen na het aflopen van het tweedaagse kerstbestand viel Rusland de Oekraïense hoofdstad Kyiv aan met raketten. Rusland en Oekraïne beschuldigden elkaar tijdens het bestand ook van schendingen aan het front.",
+        "imageUrl": "https://images.nu.nl/m/9epxfxza02op_sqr256/250/0/3001/3001/kyiv-meteen-na-aflopen-kerstbestand-aangevallen-door-rusland.jpg"
+      },
+      {
+        "title": "Opvarenden cruiseschip Volendam zien Amerikaans marineschip voor kust Cuba",
+        "url": "https://www.nu.nl/buitenland/6421015/opvarenden-cruiseschip-volendam-zien-amerikaans-marineschip-voor-kust-cuba.html",
+        "date": "Sat, 26 Dec 2026 06:03:54 +0100",
+        "summary": "Opvarenden van het Nederlandse cruiseschip Volendam hebben voor de kust van Cuba een Amerikaans marineschip met helikopters zien liggen. Het voedt geruchten over een militaire actie van de VS in Cuba, al lijkt die niet meteen aanstaande.",
+        "imageUrl": "https://images.nu.nl/m/xq0xyysat2l5_sqr256/0/133/1066/1066/opvarenden-cruiseschip-volendam-zien-amerikaans-marineschip-voor-kust-cuba.jpg"
+      },
+      {
+        "title": "Gijzeling beëindigd in tbs-kliniek Nijmegen, twee mensen aangehouden",
+        "url": "https://www.nu.nl/binnenland/6421013/gijzeling-beeindigd-in-tbs-kliniek-nijmegen-twee-mensen-aangehouden.html",
         "date": "Fri, 25 Dec 2026 23:34:58 +0100",
-        "summary": "De politie meldt dat er in een kliniek in Nijmegen een gijzelingssituatie aan de gang is. Het zou gaan om de tbs-kliniek aan de Weg door Jonkerbos. De politie is met meerdere eenheden aanwezig.",
-        "imageUrl": "https://images.nu.nl/m/qxlxt0ga213a_sqr256/1150/550/4798/4798/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.jpg"
+        "summary": "In de tbs-kliniek aan de Weg door Jonkerbos in Nijmegen zijn vrijdagavond vier personen gegijzeld geweest, meldt de politie. De gijzelingssituatie kon even voor 01.00 uur in de nacht van vrijdag op zaterdag worden beëindigd. De twee vermeende gijzelnemers zijn aangehouden.",
+        "imageUrl": "https://images.nu.nl/m/dalxg7la3iug_sqr256/609/6/5636/5636/gijzeling-beeindigd-in-tbs-kliniek-nijmegen-twee-mensen-aangehouden.jpg"
       },
       {
         "title": "Noodweer VS houdt aan tot Kerst met overstromingen en stroomuitval",
@@ -37,20 +51,6 @@
         "date": "Fri, 25 Dec 2026 20:23:01 +0100",
         "summary": "Vrijdag is de op twee na warmste Eerste Kerstdag ooit gemeten. De maximumtemperatuur in De Bilt was 12,5 graden. Alleen in 2015 en 1997 was Eerste Kerstdag warmer.",
         "imageUrl": "https://images.nu.nl/m/lfuxqwla5hvi_sqr256/2738/0/5504/5504/eerste-kerstdag-is-op-twee-na-warmste-ooit-gemeten.jpg"
-      },
-      {
-        "title": "Coureur Loek Hartog werd 'grootste superheld ooit': 'Ik deed iets doodnormaals'",
-        "url": "https://www.nu.nl/sport-overig/6419063/coureur-loek-hartog-werd-grootste-superheld-ooit-ik-deed-iets-doodnormaals.html",
-        "date": "Fri, 25 Dec 2026 20:04:20 +0100",
-        "summary": "Coureur Loek Hartog redde in september het leven van Ollie Millroy door zijn concurrent binnen een minuut uit een brandende auto te krijgen. Een heldendaad? Niet volgens Hartog, vertelt hij in een eindejaarsinterview. \"Ik deed iets doodnormaals.\"",
-        "imageUrl": "https://images.nu.nl/m/do7xruwarcpj_sqr256/312/0/1079/1079/coureur-loek-hartog-werd-grootste-superheld-ooit-ik-deed-iets-doodnormaals.jpg"
-      },
-      {
-        "title": "Zeer zwaar illegaal vuurwerk gevonden in Utrecht: 'Levensgevaarlijke situatie'",
-        "url": "https://www.nu.nl/binnenland/6421005/zeer-zwaar-illegaal-vuurwerk-gevonden-in-utrecht-levensgevaarlijke-situatie.html",
-        "date": "Fri, 25 Dec 2026 19:22:09 +0100",
-        "summary": "De politie heeft in de nacht van donderdag op vrijdag in Utrecht zeer zwaar illegaal vuurwerk in beslaggenomen. De politie omschrijft het gevonden vuurwerk als \"explosieven met een verwoestende kracht.\"",
-        "imageUrl": "https://images.nu.nl/m/qqfxlp3avmun_sqr256/0/492/3508/3508/zeer-zwaar-illegaal-vuurwerk-gevonden-in-utrecht-levensgevaarlijke-situatie.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "01:55",
+        "time": "08:10",
         "mmHour": 0.0
       },
       {
-        "time": "02:00",
+        "time": "08:15",
         "mmHour": 0.0
       },
       {
-        "time": "02:05",
+        "time": "08:20",
         "mmHour": 0.0
       },
       {
-        "time": "02:10",
+        "time": "08:25",
         "mmHour": 0.0
       },
       {
-        "time": "02:15",
+        "time": "08:30",
         "mmHour": 0.0
       },
       {
-        "time": "02:20",
+        "time": "08:35",
         "mmHour": 0.0
       },
       {
-        "time": "02:25",
+        "time": "08:40",
         "mmHour": 0.0
       },
       {
-        "time": "02:30",
+        "time": "08:45",
         "mmHour": 0.0
       },
       {
-        "time": "02:35",
+        "time": "08:50",
         "mmHour": 0.0
       },
       {
-        "time": "02:40",
+        "time": "08:55",
         "mmHour": 0.0
       },
       {
-        "time": "02:45",
+        "time": "09:00",
         "mmHour": 0.0
       },
       {
-        "time": "02:50",
+        "time": "09:05",
         "mmHour": 0.0
       },
       {
-        "time": "02:55",
+        "time": "09:10",
         "mmHour": 0.0
       },
       {
-        "time": "03:00",
+        "time": "09:15",
         "mmHour": 0.0
       },
       {
-        "time": "03:05",
+        "time": "09:20",
         "mmHour": 0.0
       },
       {
-        "time": "03:10",
+        "time": "09:25",
         "mmHour": 0.0
       },
       {
-        "time": "03:15",
+        "time": "09:30",
         "mmHour": 0.0
       },
       {
-        "time": "03:20",
+        "time": "09:35",
         "mmHour": 0.0
       },
       {
-        "time": "03:25",
+        "time": "09:40",
         "mmHour": 0.0
       },
       {
-        "time": "03:30",
+        "time": "09:45",
         "mmHour": 0.0
       },
       {
-        "time": "03:35",
+        "time": "09:50",
         "mmHour": 0.0
       },
       {
-        "time": "03:40",
+        "time": "09:55",
         "mmHour": 0.0
       },
       {
-        "time": "03:45",
+        "time": "10:00",
         "mmHour": 0.0
       },
       {
-        "time": "03:50",
+        "time": "10:05",
         "mmHour": 0.0
       }
     ],
-    "temperature": 11.0,
-    "description": "Zwaar bewolkt",
+    "temperature": 9.9,
+    "description": "Zwaar bewolkt en regen",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-26T00:58:05+00:00",
-    "rainUpdatedAt": "2026-12-26T00:58:06+00:00"
+    "weatherUpdatedAt": "2026-12-26T07:08:08+00:00",
+    "rainUpdatedAt": "2026-12-26T07:08:08+00:00"
   }
 }
