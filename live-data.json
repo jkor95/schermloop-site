@@ -1,8 +1,15 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-25T20:55:26+00:00",
+    "updatedAt": "2026-12-26T00:58:05+00:00",
     "headlines": [
+      {
+        "title": "Grote politie-inzet wegens gijzelingssituatie in tbs-kliniek Nijmegen",
+        "url": "https://www.nu.nl/binnenland/6421013/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.html",
+        "date": "Fri, 25 Dec 2026 23:34:58 +0100",
+        "summary": "De politie meldt dat er in een kliniek in Nijmegen een gijzelingssituatie aan de gang is. Het zou gaan om de tbs-kliniek aan de Weg door Jonkerbos. De politie is met meerdere eenheden aanwezig.",
+        "imageUrl": "https://images.nu.nl/m/qxlxt0ga213a_sqr256/1150/550/4798/4798/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.jpg"
+      },
       {
         "title": "Noodweer VS houdt aan tot Kerst met overstromingen en stroomuitval",
         "url": "https://www.nu.nl/buitenland/6421011/noodweer-vs-houdt-aan-tot-kerst-met-overstromingen-en-stroomuitval.html",
@@ -44,13 +51,6 @@
         "date": "Fri, 25 Dec 2026 19:22:09 +0100",
         "summary": "De politie heeft in de nacht van donderdag op vrijdag in Utrecht zeer zwaar illegaal vuurwerk in beslaggenomen. De politie omschrijft het gevonden vuurwerk als \"explosieven met een verwoestende kracht.\"",
         "imageUrl": "https://images.nu.nl/m/qqfxlp3avmun_sqr256/0/492/3508/3508/zeer-zwaar-illegaal-vuurwerk-gevonden-in-utrecht-levensgevaarlijke-situatie.jpg"
-      },
-      {
-        "title": "De films van 2026: van een mythisch epos tot een overvloed aan vervolgen",
-        "url": "https://www.nu.nl/film/6418507/de-films-van-2026-van-een-mythisch-epos-tot-een-overvloed-aan-vervolgen.html",
-        "date": "Fri, 25 Dec 2026 19:01:56 +0100",
-        "summary": "Van een mythisch epos tot opnieuw een overvloed aan vervolgen: 2026 was een goed gevuld filmjaar. Moeite met kiezen wat je nog moet kijken? NU.nl zet de leukste titels van dit jaar voor je op een rij.",
-        "imageUrl": "https://images.nu.nl/m/frtx9vlag3ni_sqr256/100/0/533/533/de-films-van-2026-van-een-mythisch-epos-tot-een-overvloed-aan-vervolgen.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "21:55",
+        "time": "01:55",
         "mmHour": 0.0
       },
       {
-        "time": "22:00",
+        "time": "02:00",
         "mmHour": 0.0
       },
       {
-        "time": "22:05",
+        "time": "02:05",
         "mmHour": 0.0
       },
       {
-        "time": "22:10",
+        "time": "02:10",
         "mmHour": 0.0
       },
       {
-        "time": "22:15",
+        "time": "02:15",
         "mmHour": 0.0
       },
       {
-        "time": "22:20",
+        "time": "02:20",
         "mmHour": 0.0
       },
       {
-        "time": "22:25",
+        "time": "02:25",
         "mmHour": 0.0
       },
       {
-        "time": "22:30",
+        "time": "02:30",
         "mmHour": 0.0
       },
       {
-        "time": "22:35",
+        "time": "02:35",
         "mmHour": 0.0
       },
       {
-        "time": "22:40",
+        "time": "02:40",
         "mmHour": 0.0
       },
       {
-        "time": "22:45",
+        "time": "02:45",
         "mmHour": 0.0
       },
       {
-        "time": "22:50",
+        "time": "02:50",
         "mmHour": 0.0
       },
       {
-        "time": "22:55",
+        "time": "02:55",
         "mmHour": 0.0
       },
       {
-        "time": "23:00",
+        "time": "03:00",
         "mmHour": 0.0
       },
       {
-        "time": "23:05",
+        "time": "03:05",
         "mmHour": 0.0
       },
       {
-        "time": "23:10",
+        "time": "03:10",
         "mmHour": 0.0
       },
       {
-        "time": "23:15",
+        "time": "03:15",
         "mmHour": 0.0
       },
       {
-        "time": "23:20",
+        "time": "03:20",
         "mmHour": 0.0
       },
       {
-        "time": "23:25",
+        "time": "03:25",
         "mmHour": 0.0
       },
       {
-        "time": "23:30",
+        "time": "03:30",
         "mmHour": 0.0
       },
       {
-        "time": "23:35",
+        "time": "03:35",
         "mmHour": 0.0
       },
       {
-        "time": "23:40",
+        "time": "03:40",
         "mmHour": 0.0
       },
       {
-        "time": "23:45",
+        "time": "03:45",
         "mmHour": 0.0
       },
       {
-        "time": "23:50",
+        "time": "03:50",
         "mmHour": 0.0
       }
     ],
-    "temperature": 11.7,
+    "temperature": 11.0,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-25T20:55:26+00:00",
-    "rainUpdatedAt": "2026-12-25T20:55:26+00:00"
+    "weatherUpdatedAt": "2026-12-26T00:58:05+00:00",
+    "rainUpdatedAt": "2026-12-26T00:58:06+00:00"
   }
 }
