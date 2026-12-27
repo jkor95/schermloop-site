@@ -1,21 +1,21 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-26T22:32:55+00:00",
+    "updatedAt": "2026-12-27T01:52:43+00:00",
     "headlines": [
       {
-        "title": "Alleen in 2015 was het kouder tijdens Kerst dan dit jaar",
-        "url": "https://www.nu.nl/binnenland/6421065/alleen-in-2015-was-het-kouder-tijdens-kerst-dan-dit-jaar.html",
+        "title": "Alleen in 2015 was het warmer tijdens Kerst dan dit jaar",
+        "url": "https://www.nu.nl/binnenland/6421065/alleen-in-2015-was-het-warmer-tijdens-kerst-dan-dit-jaar.html",
         "date": "Sat, 26 Dec 2026 22:31:21 +0100",
         "summary": "De Kerst van 2026 gaat de boeken in als de op een na warmste Kerst ooit gemeten. Alleen in 2015 was het tijdens de kerstdagen warmer dan dit jaar.",
-        "imageUrl": "https://images.nu.nl/m/4r3xvqxa66bc_sqr256/0/0/4617/4617/alleen-in-2015-was-het-kouder-tijdens-kerst-dan-dit-jaar.jpg"
+        "imageUrl": "https://images.nu.nl/m/4r3xvqxa66bc_sqr256/0/0/4617/4617/alleen-in-2015-was-het-warmer-tijdens-kerst-dan-dit-jaar.jpg"
       },
       {
-        "title": "Servië naar de stembus, maar lijkt te blijven balanceren tussen EU en Rusland",
-        "url": "https://www.nu.nl/buitenland/6420242/servie-naar-de-stembus-maar-lijkt-te-blijven-balanceren-tussen-eu-en-rusland.html",
+        "title": "Servië balanceert tussen Moskou en Brussel: 'EU staat 1-0 achter'",
+        "url": "https://www.nu.nl/buitenland/6420242/servie-balanceert-tussen-moskou-en-brussel-eu-staat-1-0-achter.html",
         "date": "Sat, 26 Dec 2026 21:47:50 +0100",
         "summary": "Servië gaat zondag opnieuw naar de stembus. Na de monsterzege van de studentenbeweging kiezen de Serviërs nu een nieuwe president. Jarenlang hield het land zowel Moskou als Brussel te vriend. Ook de nieuwe regering lijkt die koers te willen aanhouden.",
-        "imageUrl": "https://images.nu.nl/m/frdxfblaswno_sqr256/329/493/3329/3329/servie-naar-de-stembus-maar-lijkt-te-blijven-balanceren-tussen-eu-en-rusland.jpg"
+        "imageUrl": "https://images.nu.nl/m/frdxfblaswno_sqr256/329/493/3329/3329/servie-balanceert-tussen-moskou-en-brussel-eu-staat-1-0-achter.jpg"
       },
       {
         "title": "Video | Wandelaars met helikopter gered uit Verdronken Land van Saeftinghe",
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "23:35",
+        "time": "02:55",
         "mmHour": 0.0
       },
       {
-        "time": "23:40",
+        "time": "03:00",
         "mmHour": 0.0
       },
       {
-        "time": "23:45",
+        "time": "03:05",
         "mmHour": 0.0
       },
       {
-        "time": "23:50",
+        "time": "03:10",
         "mmHour": 0.0
       },
       {
-        "time": "23:55",
+        "time": "03:15",
         "mmHour": 0.0
       },
       {
-        "time": "00:00",
+        "time": "03:20",
         "mmHour": 0.0
       },
       {
-        "time": "00:05",
+        "time": "03:25",
         "mmHour": 0.0
       },
       {
-        "time": "00:10",
+        "time": "03:30",
         "mmHour": 0.0
       },
       {
-        "time": "00:15",
+        "time": "03:35",
         "mmHour": 0.0
       },
       {
-        "time": "00:20",
+        "time": "03:40",
         "mmHour": 0.0
       },
       {
-        "time": "00:25",
+        "time": "03:45",
         "mmHour": 0.0
       },
       {
-        "time": "00:30",
+        "time": "03:50",
         "mmHour": 0.0
       },
       {
-        "time": "00:35",
+        "time": "03:55",
         "mmHour": 0.0
       },
       {
-        "time": "00:40",
+        "time": "04:00",
         "mmHour": 0.0
       },
       {
-        "time": "00:45",
+        "time": "04:05",
         "mmHour": 0.0
       },
       {
-        "time": "00:50",
+        "time": "04:10",
         "mmHour": 0.0
       },
       {
-        "time": "00:55",
+        "time": "04:15",
         "mmHour": 0.0
       },
       {
-        "time": "01:00",
+        "time": "04:20",
         "mmHour": 0.0
       },
       {
-        "time": "01:05",
+        "time": "04:25",
         "mmHour": 0.0
       },
       {
-        "time": "01:10",
+        "time": "04:30",
         "mmHour": 0.0
       },
       {
-        "time": "01:15",
+        "time": "04:35",
         "mmHour": 0.0
       },
       {
-        "time": "01:20",
+        "time": "04:40",
         "mmHour": 0.0
       },
       {
-        "time": "01:25",
+        "time": "04:45",
         "mmHour": 0.0
       },
       {
-        "time": "01:30",
+        "time": "04:50",
         "mmHour": 0.0
       }
     ],
-    "temperature": 7.9,
+    "temperature": 7.8,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-26T22:32:55+00:00",
-    "rainUpdatedAt": "2026-12-26T22:32:56+00:00"
+    "weatherUpdatedAt": "2026-12-27T01:52:43+00:00",
+    "rainUpdatedAt": "2026-12-27T01:52:44+00:00"
   }
 }
