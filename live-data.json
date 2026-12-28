@@ -1,8 +1,22 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-27T23:25:30+00:00",
+    "updatedAt": "2026-12-28T03:06:51+00:00",
     "headlines": [
+      {
+        "title": "Man met steekwonden rijdt met auto woning in Poortugaal binnen en overlijdt",
+        "url": "https://www.nu.nl/binnenland/6421133/man-met-steekwonden-rijdt-met-auto-woning-in-poortugaal-binnen-en-overlijdt.html",
+        "date": "Mon, 28 Dec 2026 01:01:45 +0100",
+        "summary": "Een 39-jarige man uit Hoogvliet is zondagavond omgekomen. Hij reed met zijn auto een woning aan de Kruisdijk in Poortugaal binnen, meldt de politie. De man bleek meerdere steekwonden te hebben.",
+        "imageUrl": "https://images.nu.nl/m/lfoxquyagk0k_sqr256/0/0/4667/4667/man-met-steekwonden-rijdt-met-auto-woning-in-poortugaal-binnen-en-overlijdt.jpg"
+      },
+      {
+        "title": "Hoogleraar stevent af op forse winst bij Servische presidentsverkiezingen",
+        "url": "https://www.nu.nl/buitenland/6421132/hoogleraar-stevent-af-op-forse-winst-bij-servische-presidentsverkiezingen.html",
+        "date": "Mon, 28 Dec 2026 00:42:56 +0100",
+        "summary": "Radomir Saičić heeft een forse voorsprong bij de Servische presidentsverkiezingen, blijkt uit de laatste stemtelling. De verwachting is dat hij de verkiezing ruim wint. De stembusgang werd geboycot door de belangrijkste oppositiepartij en overschaduwd door een dodelijke explosie in een munitiefabriek begin december.",
+        "imageUrl": "https://images.nu.nl/m/xgcx2jvatwe4_sqr256/699/0/3992/3992/hoogleraar-stevent-af-op-forse-winst-bij-servische-presidentsverkiezingen.jpg"
+      },
       {
         "title": "Trump tekent wet over Amerikaanse chipsexport niet, maar stopt die ook niet",
         "url": "https://www.nu.nl/economie/6421131/trump-tekent-wet-over-amerikaanse-chipsexport-niet-maar-stopt-die-ook-niet.html",
@@ -37,20 +51,6 @@
         "date": "Sun, 27 Dec 2026 22:13:00 +0100",
         "summary": "Een veertienjarige jongen uit Nederland is opgepakt na een vermoedelijke aanslag op een verkeerd adres in Antwerpen. De tiener stak in de nacht van vrijdag op zaterdag zwaar vuurwerk af bij een woning, maar moest waarschijnlijk in de straat ernaast zijn.",
         "imageUrl": "https://images.nu.nl/m/epsxh4ca3v11_sqr256/1871/0/3744/3744/jongen-14-uit-nederland-opgepakt-na-aanslag-op-verkeerd-adres-in-antwerpen.jpg"
-      },
-      {
-        "title": "Live | WK darts | Littler nog één set verwijderd van plek in achtste finales",
-        "url": "https://www.nu.nl/sport-overig/6421122/wk-darts-littler-nog-een-set-verwijderd-van-plek-in-achtste-finales.html",
-        "date": "Sun, 27 Dec 2026 21:29:33 +0100",
-        "summary": "Goedenavond en welkom in dit liveblog. Hier houden we je op de hoogte van het WK darts. Veel plezier!",
-        "imageUrl": "https://images.nu.nl/m/uvlxjweasebv_sqr256/1023/0/3856/3856/wk-darts-littler-nog-een-set-verwijderd-van-plek-in-achtste-finales.jpg"
-      },
-      {
-        "title": "Gehavende Chris Huizinga verrast op NK na fietsongeval: 'Knap wat hij doet'",
-        "url": "https://www.nu.nl/schaatsen/6421104/gehavende-chris-huizinga-verrast-op-nk-na-fietsongeval-knap-wat-hij-doet.html",
-        "date": "Sun, 27 Dec 2026 21:01:28 +0100",
-        "summary": "Chris Huizinga rijdt met meerdere kneuzingen in zijn rug het NK allround. De Groninger schaatst met pijn nadat hij vorige week hard ten val was gekomen bij een fietsongeluk. Toch won hij zondag de 5.000 meter en staat hij tweede in het klassement.",
-        "imageUrl": "https://images.nu.nl/m/xa3xwjsadf6m_sqr256/833/6/3995/3995/gehavende-chris-huizinga-verrast-op-nk-na-fietsongeval-knap-wat-hij-doet.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "00:30",
+        "time": "04:10",
         "mmHour": 0.0
       },
       {
-        "time": "00:35",
+        "time": "04:15",
         "mmHour": 0.0
       },
       {
-        "time": "00:40",
+        "time": "04:20",
         "mmHour": 0.0
       },
       {
-        "time": "00:45",
+        "time": "04:25",
         "mmHour": 0.0
       },
       {
-        "time": "00:50",
+        "time": "04:30",
         "mmHour": 0.0
       },
       {
-        "time": "00:55",
+        "time": "04:35",
         "mmHour": 0.0
       },
       {
-        "time": "01:00",
+        "time": "04:40",
         "mmHour": 0.0
       },
       {
-        "time": "01:05",
+        "time": "04:45",
         "mmHour": 0.0
       },
       {
-        "time": "01:10",
+        "time": "04:50",
         "mmHour": 0.0
       },
       {
-        "time": "01:15",
+        "time": "04:55",
         "mmHour": 0.0
       },
       {
-        "time": "01:20",
-        "mmHour": 0.1
+        "time": "05:00",
+        "mmHour": 0.0
       },
       {
-        "time": "01:25",
-        "mmHour": 0.1
+        "time": "05:05",
+        "mmHour": 0.0
       },
       {
-        "time": "01:30",
-        "mmHour": 0.1
+        "time": "05:10",
+        "mmHour": 0.0
       },
       {
-        "time": "01:35",
-        "mmHour": 0.1
+        "time": "05:15",
+        "mmHour": 0.0
       },
       {
-        "time": "01:40",
-        "mmHour": 0.1
+        "time": "05:20",
+        "mmHour": 0.0
       },
       {
-        "time": "01:45",
-        "mmHour": 0.1
+        "time": "05:25",
+        "mmHour": 0.0
       },
       {
-        "time": "01:50",
-        "mmHour": 0.1
+        "time": "05:30",
+        "mmHour": 0.0
       },
       {
-        "time": "01:55",
-        "mmHour": 0.1
+        "time": "05:35",
+        "mmHour": 0.0
       },
       {
-        "time": "02:00",
-        "mmHour": 0.1
+        "time": "05:40",
+        "mmHour": 0.0
       },
       {
-        "time": "02:05",
-        "mmHour": 0.21
+        "time": "05:45",
+        "mmHour": 0.0
       },
       {
-        "time": "02:10",
-        "mmHour": 0.21
+        "time": "05:50",
+        "mmHour": 0.0
       },
       {
-        "time": "02:15",
-        "mmHour": 0.21
+        "time": "05:55",
+        "mmHour": 0.0
       },
       {
-        "time": "02:20",
-        "mmHour": 0.21
+        "time": "06:00",
+        "mmHour": 0.0
       },
       {
-        "time": "02:25",
-        "mmHour": 0.21
+        "time": "06:05",
+        "mmHour": 0.0
       }
     ],
-    "temperature": 9.8,
+    "temperature": 11.1,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-27T23:25:31+00:00",
-    "rainUpdatedAt": "2026-12-27T23:25:31+00:00"
+    "weatherUpdatedAt": "2026-12-28T03:06:52+00:00",
+    "rainUpdatedAt": "2026-12-28T03:06:53+00:00"
   }
 }
