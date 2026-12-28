@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "04:10",
+        "time": "12:20",
         "mmHour": 0.0
       },
       {
-        "time": "04:15",
+        "time": "12:25",
         "mmHour": 0.0
       },
       {
-        "time": "04:20",
+        "time": "12:30",
         "mmHour": 0.0
       },
       {
-        "time": "04:25",
+        "time": "12:35",
         "mmHour": 0.0
       },
       {
-        "time": "04:30",
+        "time": "12:40",
         "mmHour": 0.0
       },
       {
-        "time": "04:35",
+        "time": "12:45",
         "mmHour": 0.0
       },
       {
-        "time": "04:40",
+        "time": "12:50",
         "mmHour": 0.0
       },
       {
-        "time": "04:45",
+        "time": "12:55",
         "mmHour": 0.0
       },
       {
-        "time": "04:50",
+        "time": "13:00",
         "mmHour": 0.0
       },
       {
-        "time": "04:55",
+        "time": "13:05",
         "mmHour": 0.0
       },
       {
-        "time": "05:00",
+        "time": "13:10",
         "mmHour": 0.0
       },
       {
-        "time": "05:05",
+        "time": "13:15",
         "mmHour": 0.0
       },
       {
-        "time": "05:10",
+        "time": "13:20",
         "mmHour": 0.0
       },
       {
-        "time": "05:15",
+        "time": "13:25",
         "mmHour": 0.0
       },
       {
-        "time": "05:20",
+        "time": "13:30",
         "mmHour": 0.0
       },
       {
-        "time": "05:25",
+        "time": "13:35",
         "mmHour": 0.0
       },
       {
-        "time": "05:30",
+        "time": "13:40",
         "mmHour": 0.0
       },
       {
-        "time": "05:35",
+        "time": "13:45",
         "mmHour": 0.0
       },
       {
-        "time": "05:40",
+        "time": "13:50",
         "mmHour": 0.0
       },
       {
-        "time": "05:45",
+        "time": "13:55",
         "mmHour": 0.0
       },
       {
-        "time": "05:50",
+        "time": "14:00",
         "mmHour": 0.0
       },
       {
-        "time": "05:55",
+        "time": "14:05",
         "mmHour": 0.0
       },
       {
-        "time": "06:00",
+        "time": "14:10",
         "mmHour": 0.0
       },
       {
-        "time": "06:05",
+        "time": "14:15",
         "mmHour": 0.0
       }
     ],
-    "temperature": 11.1,
+    "temperature": 10.7,
     "description": "Zwaar bewolkt",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-28T03:06:52+00:00",
-    "rainUpdatedAt": "2026-12-28T03:06:53+00:00"
+    "weatherUpdatedAt": "2026-12-28T11:16:33+00:00",
+    "rainUpdatedAt": "2026-12-28T11:16:33+00:00"
   }
 }
