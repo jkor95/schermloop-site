@@ -1,8 +1,22 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-28T21:35:00+00:00",
+    "updatedAt": "2026-12-29T03:58:43+00:00",
     "headlines": [
+      {
+        "title": "Gian van Veen al vroeg klaar op WK darts door pijnlijke nederlaag tegen Gurney",
+        "url": "https://www.nu.nl/darts/6421205/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.html",
+        "date": "Mon, 28 Dec 2026 23:42:28 +0100",
+        "summary": "Gian van Veen is maandagavond zeer verrassend uitgeschakeld in de derde ronde van het WK darts in Londen. De verliezend finalist van vorig jaar gaf tegen Daryl Gurney een 3-1-voorsprong weg en leed een pijnlijke nederlaag: 4-3.",
+        "imageUrl": "https://images.nu.nl/m/am2xd5gasv41_sqr256/1007/0/3568/3568/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.jpg"
+      },
+      {
+        "title": "Stroomstoring na waterlekkage in Rotterdamse gevangenis De Schie voorbij",
+        "url": "https://www.nu.nl/binnenland/6421204/stroomstoring-na-waterlekkage-in-rotterdamse-gevangenis-de-schie-voorbij.html",
+        "date": "Mon, 28 Dec 2026 23:04:25 +0100",
+        "summary": "Gevangenis De Schie in Rotterdam kampte maandagavond met een waterlekkage en uit voorzorg werd ook een deel van de stroomvoorziening uitgeschakeld. De cellen bleven droog. In de nacht van maandag op dinsdag werden de problemen opgelost.",
+        "imageUrl": "https://images.nu.nl/m/9ogxkgyaxjff_sqr256/524/0/3830/3830/stroomstoring-na-waterlekkage-in-rotterdamse-gevangenis-de-schie-voorbij.jpg"
+      },
       {
         "title": "Fem van Empel onthult reden voor wielerpauze: 'Had 7 jaar geen menstruatie'",
         "url": "https://www.nu.nl/wielrennen/6421203/fem-van-empel-onthult-reden-voor-wielerpauze-had-7-jaar-geen-menstruatie.html",
@@ -37,20 +51,6 @@
         "date": "Mon, 28 Dec 2026 21:00:35 +0100",
         "summary": "Red Bull Racing heeft maandag de contracten van twee belangrijke kopstukken verlengd. Technisch directeur Pierre Waché en Ben Hodgkinson, de technische baas van de motorenafdeling van de renstal van Max Verstappen, hebben beiden nieuwe langdurige contracten bij het team getekend.",
         "imageUrl": "https://images.nu.nl/m/j88xz3aak4ye_sqr256/421/0/3992/3992/red-bull-legt-twee-kopstukken-langer-vast-met-wache-en-hodgkinson.jpg"
-      },
-      {
-        "title": "Sommige gemeenten kunnen geen uitkeringen uitbetalen door incident bij bank",
-        "url": "https://www.nu.nl/economie/6421196/sommige-gemeenten-kunnen-geen-uitkeringen-uitbetalen-door-incident-bij-bank.html",
-        "date": "Mon, 28 Dec 2026 20:49:27 +0100",
-        "summary": "Een aantal gemeenten kan geen uitkeringen uitbetalen als gevolg van een beveiligingsincident bij BNG Bank, die de betalingen van Nederlandse gemeenten verzorgt. De bank heeft uit voorzorg systemen buiten werking gesteld.",
-        "imageUrl": "https://images.nu.nl/m/2m4xcfkat48o_sqr256/1284/0/5573/5573/sommige-gemeenten-kunnen-geen-uitkeringen-uitbetalen-door-incident-bij-bank.jpg"
-      },
-      {
-        "title": "Politie treft 400 kilo vuurwerk aan na achtervolging in Brabant, man aangehouden",
-        "url": "https://www.nu.nl/binnenland/6421195/politie-treft-400-kilo-vuurwerk-aan-na-achtervolging-in-brabant-man-aangehouden.html",
-        "date": "Mon, 28 Dec 2026 20:40:12 +0100",
-        "summary": "De politie heeft zondag in een loods in het Brabantse Nuenen een grote hoeveelheid illegaal vuurwerk aangetroffen. Eerder hadden agenten twee verdachte auto's gespot, waarvan ze er een achtervolgden. Eén man is aangehouden.",
-        "imageUrl": "https://images.nu.nl/m/75axcmfaoe8l_sqr256/298/0/532/532/politie-treft-400-kilo-vuurwerk-aan-na-achtervolging-in-brabant-man-aangehouden.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "22:35",
+        "time": "05:00",
         "mmHour": 0.0
       },
       {
-        "time": "22:40",
+        "time": "05:05",
         "mmHour": 0.0
       },
       {
-        "time": "22:45",
+        "time": "05:10",
         "mmHour": 0.0
       },
       {
-        "time": "22:50",
+        "time": "05:15",
         "mmHour": 0.0
       },
       {
-        "time": "22:55",
+        "time": "05:20",
         "mmHour": 0.0
       },
       {
-        "time": "23:00",
+        "time": "05:25",
         "mmHour": 0.0
       },
       {
-        "time": "23:05",
+        "time": "05:30",
         "mmHour": 0.0
       },
       {
-        "time": "23:10",
+        "time": "05:35",
         "mmHour": 0.0
       },
       {
-        "time": "23:15",
+        "time": "05:40",
         "mmHour": 0.0
       },
       {
-        "time": "23:20",
+        "time": "05:45",
         "mmHour": 0.0
       },
       {
-        "time": "23:25",
+        "time": "05:50",
         "mmHour": 0.0
       },
       {
-        "time": "23:30",
+        "time": "05:55",
         "mmHour": 0.0
       },
       {
-        "time": "23:35",
+        "time": "06:00",
         "mmHour": 0.0
       },
       {
-        "time": "23:40",
+        "time": "06:05",
         "mmHour": 0.0
       },
       {
-        "time": "23:45",
+        "time": "06:10",
         "mmHour": 0.0
       },
       {
-        "time": "23:50",
+        "time": "06:15",
         "mmHour": 0.0
       },
       {
-        "time": "23:55",
+        "time": "06:20",
         "mmHour": 0.0
       },
       {
-        "time": "00:00",
+        "time": "06:25",
         "mmHour": 0.0
       },
       {
-        "time": "00:05",
+        "time": "06:30",
         "mmHour": 0.0
       },
       {
-        "time": "00:10",
+        "time": "06:35",
         "mmHour": 0.0
       },
       {
-        "time": "00:15",
+        "time": "06:40",
         "mmHour": 0.0
       },
       {
-        "time": "00:20",
+        "time": "06:45",
         "mmHour": 0.0
       },
       {
-        "time": "00:25",
+        "time": "06:50",
         "mmHour": 0.0
       },
       {
-        "time": "00:30",
+        "time": "06:55",
         "mmHour": 0.0
       }
     ],
-    "temperature": 7.9,
-    "description": "Zwaar bewolkt",
+    "temperature": 8.3,
+    "description": "Vrijwel onbewolkt (zonnig/helder)",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-28T21:35:00+00:00",
-    "rainUpdatedAt": "2026-12-28T21:35:01+00:00"
+    "weatherUpdatedAt": "2026-12-29T03:58:43+00:00",
+    "rainUpdatedAt": "2026-12-29T03:58:44+00:00"
   }
 }
