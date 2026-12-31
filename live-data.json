@@ -1,13 +1,20 @@
 {
   "news": {
     "source": "NU.nl",
-    "updatedAt": "2026-12-30T21:59:44+00:00",
+    "updatedAt": "2026-12-31T02:27:04+00:00",
     "headlines": [
+      {
+        "title": "Chinese advocaat met banden in Peking had seks met Amerikaanse diplomaten",
+        "url": "https://www.nu.nl/buitenland/6421418/chinese-advocaat-met-banden-in-peking-had-seks-met-amerikaanse-diplomaten.html",
+        "date": "Wed, 30 Dec 2026 23:03:22 +0100",
+        "summary": "Het Amerikaanse ministerie van Justitie doet onderzoek naar een voormalige medewerker van een groot Amerikaans advocatenkantoor. De Chinese advocaat zou seks hebben gehad met Amerikaanse diplomaten terwijl ze in contact stond met Chinese inlichtingendiensten.",
+        "imageUrl": "https://images.nu.nl/m/goexnsyai5du_sqr256/1522/0/3825/3825/chinese-advocaat-met-banden-in-peking-had-seks-met-amerikaanse-diplomaten.jpg"
+      },
       {
         "title": "Alle Nederlanders uitgeschakeld op WK darts na kansloos verlies Wattimena",
         "url": "https://www.nu.nl/darts/6421404/alle-nederlanders-uitgeschakeld-op-wk-darts-na-kansloos-verlies-wattimena.html",
         "date": "Wed, 30 Dec 2026 22:38:50 +0100",
-        "summary": "Jermaine Wattimena heeft woensdag niet voor een stunt kunnen zorgen op het WK darts. 'The Machine Gun' verloor in de achtste finales met 4-1 van Luke Humphries. Daarmee zijn alle Nederlanders op het WK uitgeschakeld.",
+        "summary": "Jermaine Wattimena heeft woensdag niet voor een stunt kunnen zorgen op het WK darts. 'The Machine Gun' verloor in de achtste finales met 4-1 van Luke Humphries. Daardoor zijn alle Nederlanders op het WK uitgeschakeld.",
         "imageUrl": "https://images.nu.nl/m/y0sxslua8byc_sqr256/1239/0/3600/3600/alle-nederlanders-uitgeschakeld-op-wk-darts-na-kansloos-verlies-wattimena.jpg"
       },
       {
@@ -44,13 +51,6 @@
         "date": "Wed, 30 Dec 2026 20:50:01 +0100",
         "summary": "Voor de Oekraïense krijgsgevangene Valentyn Zubriychuk was de gevangenenruil tussen Rusland en Oekraïne deze week wel heel bijzonder. De dertigjarige militair vroeg direct na zijn vrijlating door de Russen zijn vriendin ten huwelijk. Zubriychuk had twee jaar in krijgsgevangenschap doorgebracht.",
         "imageUrl": "https://images.nu.nl/m/41zx47sardnz_sqr256/643/0/2205/2205/oekraiense-krijgsgevangene-vraagt-direct-na-vrijlating-vriendin-ten-huwelijk.jpg"
-      },
-      {
-        "title": "2,5 jaar cel voor azc-bewoners die beveiliger neerstaken: 'Hij slaapt nauwelijks'",
-        "url": "https://www.nu.nl/binnenland/6421406/25-jaar-cel-voor-azc-bewoners-die-beveiliger-neerstaken-hij-slaapt-nauwelijks.html",
-        "date": "Wed, 30 Dec 2026 20:46:12 +0100",
-        "summary": "Twee twintigjarige mannen moeten 2,5 jaar de cel in omdat ze in de zomer van 2025 een beveiliger van een asielzoekerscentrum in Blaricum hebben neergestoken. De twee mannen waren op dat moment woonachtig in het azc. Een derde bewoner krijgt een forse taakstraf.",
-        "imageUrl": "https://images.nu.nl/m/9nhxctta0rty_sqr256/756/0/4471/4471/25-jaar-cel-voor-azc-bewoners-die-beveiliger-neerstaken-hij-slaapt-nauwelijks.jpg"
       }
     ]
   },
@@ -59,106 +59,106 @@
     "place": "Dordrecht",
     "rain": [
       {
-        "time": "23:00",
+        "time": "03:25",
         "mmHour": 0.0
       },
       {
-        "time": "23:05",
+        "time": "03:30",
         "mmHour": 0.0
       },
       {
-        "time": "23:10",
+        "time": "03:35",
+        "mmHour": 0.29
+      },
+      {
+        "time": "03:40",
+        "mmHour": 0.29
+      },
+      {
+        "time": "03:45",
         "mmHour": 0.0
       },
       {
-        "time": "23:15",
-        "mmHour": 0.0
+        "time": "03:50",
+        "mmHour": 0.1
       },
       {
-        "time": "23:20",
-        "mmHour": 0.0
+        "time": "03:55",
+        "mmHour": 0.39
       },
       {
-        "time": "23:25",
-        "mmHour": 0.0
+        "time": "04:00",
+        "mmHour": 0.49
       },
       {
-        "time": "23:30",
-        "mmHour": 0.0
+        "time": "04:05",
+        "mmHour": 0.49
       },
       {
-        "time": "23:35",
-        "mmHour": 0.0
+        "time": "04:10",
+        "mmHour": 1.54
       },
       {
-        "time": "23:40",
-        "mmHour": 0.0
+        "time": "04:15",
+        "mmHour": 1.65
       },
       {
-        "time": "23:45",
-        "mmHour": 0.0
+        "time": "04:20",
+        "mmHour": 2.05
       },
       {
-        "time": "23:50",
-        "mmHour": 0.0
+        "time": "04:25",
+        "mmHour": 1.65
       },
       {
-        "time": "23:55",
-        "mmHour": 0.0
+        "time": "04:30",
+        "mmHour": 1.65
       },
       {
-        "time": "00:00",
-        "mmHour": 0.0
+        "time": "04:35",
+        "mmHour": 2.21
       },
       {
-        "time": "00:05",
-        "mmHour": 0.0
+        "time": "04:40",
+        "mmHour": 1.78
       },
       {
-        "time": "00:10",
-        "mmHour": 0.0
+        "time": "04:45",
+        "mmHour": 2.05
       },
       {
-        "time": "00:15",
-        "mmHour": 0.0
+        "time": "04:50",
+        "mmHour": 1.33
       },
       {
-        "time": "00:20",
-        "mmHour": 0.0
+        "time": "04:55",
+        "mmHour": 2.37
       },
       {
-        "time": "00:25",
-        "mmHour": 0.0
+        "time": "05:00",
+        "mmHour": 1.65
       },
       {
-        "time": "00:30",
-        "mmHour": 0.0
+        "time": "05:05",
+        "mmHour": 1.0
       },
       {
-        "time": "00:35",
-        "mmHour": 0.0
+        "time": "05:10",
+        "mmHour": 0.93
       },
       {
-        "time": "00:40",
-        "mmHour": 0.0
+        "time": "05:15",
+        "mmHour": 0.93
       },
       {
-        "time": "00:45",
-        "mmHour": 0.0
-      },
-      {
-        "time": "00:50",
-        "mmHour": 0.0
-      },
-      {
-        "time": "00:55",
-        "mmHour": 0.0
+        "time": "05:20",
+        "mmHour": 0.7
       }
     ],
-    "temperature": 7.2,
-    "description": "Vrijwel onbewolkt (zonnig/helder)",
+    "temperature": 6.5,
+    "description": "Zwaar bewolkt en regen",
     "station": "Meetstation Rotterdam",
-    "weatherUpdatedAt": "2026-12-30T21:59:44+00:00",
-    "rainUpdatedAt": "2026-12-30T21:59:45+00:00"
+    "weatherUpdatedAt": "2026-12-31T02:27:05+00:00",
+    "rainUpdatedAt": "2026-12-31T02:27:06+00:00"
   }
 }
